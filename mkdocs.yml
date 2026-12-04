@@ -1,0 +1,55 @@
+site_name: Redbook Imagery
+site_description: Field guide to free aerial and satellite imagery in crisis times, and to working when the internet is gone.
+site_url: https://yercizenler.github.io/redbook-imagery/
+repo_url: https://github.com/yercizenler/redbook-imagery
+edit_uri: edit/main/docs/
+# Plain .html links so the built site also works when opened from a USB stick or ZIP (offline plugin).
+use_directory_urls: false
+
+theme:
+  name: material
+  custom_dir: overrides
+  font: false  # HOT fonts are served locally from docs/assets/fonts (works offline)
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle: {icon: material/brightness-7, name: Dark mode}
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle: {icon: material/brightness-4, name: Light mode}
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - content.action.edit
+
+extra_css:
+  - assets/hot.css
+
+copyright: Not legal advice. Not legally binding. Please don't sue Batu. Content by Yer Çizenler and contributors.
+
+plugins:
+  - search
+  - offline
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Find imagery: imagery.md
+  - Licensing decoder: licensing.md
+  - Who does what: organizations.md
+  - History of humanitarian mapping: history.md
+  - Active events: events.md
+  - Working offline: offline.md
+  - Highlighted projects: projects.md
+  - Country notes: countries.md
+  - Contribute & make your own Redbook: contribute.md
+  - Disclaimer: disclaimer.md

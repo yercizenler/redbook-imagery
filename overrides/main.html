@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block announce %}
+  <strong>Not legal advice.</strong> Not even close. Nothing here is legally binding, and please do not sue Batu for whatever you do with it.
+  Always check each image's license with its provider. <a href="{{ 'disclaimer.html' | url }}">The full (slightly) serious disclaimer</a>
+{% endblock %}
+
+{% block content %}
+  {{ super() }}
+  <aside class="rb-disclaimer" role="note">
+    <strong>Disclaimer, again, because we mean it.</strong> This page was written by volunteers with maps, not lawyers with invoices.
+    It is not legal advice and not legally binding. It may be wrong, incomplete or out of date, because licenses change faster than we can type.
+    Whatever you do with this, and whatever you get out of it, please do not sue Batu. Verify every license with the data provider and ask a real lawyer
+    for your case. <a href="{{ 'disclaimer.html' | url }}">Full disclaimer</a>
+  </aside>
+{% endblock %}

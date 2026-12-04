@@ -1,0 +1,88 @@
+/* Fonts and colors from the HOT design system (github.com/hotosm/ui, src/themes/hot.css). Fonts are OFL, served locally so the site works offline. */
+@font-face{font-family:"Archivo";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/archivo-latin-ext-wght-normal.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Archivo";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/archivo-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Archivo";font-style:italic;font-weight:100 900;font-display:swap;src:url("fonts/archivo-latin-wght-italic.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/barlow-latin-ext-400-normal.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/barlow-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/barlow-latin-ext-700-normal.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/barlow-latin-700-normal.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/barlow-condensed-latin-ext-500-normal.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/barlow-condensed-latin-500-normal.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/barlow-condensed-latin-ext-700-normal.woff2") format("woff2");unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/barlow-condensed-latin-700-normal.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+
+:root {
+  --hot-red: #d73f3f;
+  --hot-red-dark: #b9302d;
+  --hot-red-50: #feecef;
+  --hot-navy: #182642;
+  --hot-navy-950: #111c31;
+  --hot-blue-50: #e6e9ee;
+  --hot-yellow: #fcbf26;
+  --hot-yellow-50: #fff9c3;
+  --hot-gray: #404248;
+  --md-text-font: "Archivo", Helvetica, sans-serif;
+  --md-code-font: Menlo, Monaco, Consolas, monospace;
+}
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #fff;
+  --md-primary-fg-color--light: #fff;
+  --md-primary-fg-color--dark: var(--hot-blue-50);
+  --md-primary-bg-color: var(--hot-navy);
+  --md-primary-bg-color--light: var(--hot-gray);
+  --md-accent-fg-color: var(--hot-red);
+  --md-typeset-a-color: var(--hot-red);
+  --md-default-fg-color: var(--hot-gray);
+  --md-typeset-color: var(--hot-gray);
+  --md-footer-bg-color: var(--hot-navy);
+  --md-footer-bg-color--dark: var(--hot-navy-950);
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 220;
+  --md-primary-fg-color: var(--hot-navy);
+  --md-primary-bg-color: #fff;
+  --md-default-bg-color: var(--hot-navy-950);
+  --md-accent-fg-color: #f34d47;
+  --md-typeset-a-color: #f34d47;
+  --md-footer-bg-color: #0b1322;
+  --md-footer-bg-color--dark: #070d18;
+}
+
+/* Header: white bar, navy text, red rule (like hotosm.org) */
+.md-header { border-bottom: 3px solid var(--hot-red); box-shadow: none; }
+.md-header__title { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.1rem; letter-spacing: .02em; }
+.md-header__button.md-logo { color: var(--hot-red); }
+.md-search__form { background: var(--hot-blue-50); }
+[data-md-color-scheme="slate"] .md-search__form { background: rgba(255,255,255,.08); }
+
+/* Headings: Barlow Condensed, navy */
+.md-typeset h1, .md-typeset h2, .md-typeset h3 {
+  font-family: "Barlow Condensed", "Barlow", sans-serif;
+  font-weight: 700;
+  color: var(--hot-navy);
+  letter-spacing: 0;
+}
+.md-typeset h1 { font-size: 2.4em; }
+.md-typeset h2 { border-bottom: 2px solid var(--hot-red-50); padding-bottom: .2em; }
+[data-md-color-scheme="slate"] .md-typeset :is(h1, h2, h3) { color: #fff; }
+.md-nav { font-family: "Barlow", sans-serif; font-size: .75rem; }
+.md-nav__item--section > .md-nav__link { font-weight: 700; color: var(--hot-navy); }
+
+.md-typeset a:hover { color: var(--hot-red-dark); text-decoration: underline; }
+.md-typeset table:not([class]) th { background: var(--hot-navy); color: #fff; font-family: "Barlow", sans-serif; }
+
+/* Disclaimer banner (every page) in HOT warning yellow */
+.md-banner { background: var(--hot-yellow); color: var(--hot-navy-950); }
+.md-banner a { color: var(--hot-navy-950); text-decoration: underline; font-weight: 700; }
+.md-banner__inner { font-size: .7rem; margin: .4rem auto; }
+
+/* Disclaimer box at the end of every page */
+.rb-disclaimer { margin-top: 3rem; padding: .8rem 1rem; border-left: 4px solid var(--hot-yellow); background: var(--hot-yellow-50); color: var(--hot-navy-950); font-size: .7rem; border-radius: 2px; }
+.rb-disclaimer a { color: var(--hot-navy-950); text-decoration: underline; }
+[data-md-color-scheme="slate"] .rb-disclaimer { background: rgba(252,191,38,.12); color: #fff; }
+[data-md-color-scheme="slate"] .rb-disclaimer a { color: #fff; }
+
+/* Pull quotes on the history page */
+[dir] .md-typeset blockquote { border-left: 4px solid var(--hot-red); color: inherit; font-size: 1.05em; }

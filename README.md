@@ -2,6 +2,9 @@
 
 Very high-resolution (<1m) aerial and satellite imagery is crucial in pre- and post-disaster scenarios. However, the licenses associated with these images often restrict their use, making them legally inaccessible for most purposes. This document aims to provide you, the GIS professionals, disaster response organizations, and individuals seeking access to very high-resolution aerial and satellite imagery, with a guide to imagery sources that offer licenses, allowing for a wide range of use cases, especially during a crisis. We focus on very high-resolution imagery, as it is usually required to digitize physical features for maps like [OpenStreetMap](https://www.openstreetmap.org).
 
+> [!TIP]
+> Read this guide as a website, with history, offline tools and more: **https://yercizenler.github.io/redbook-imagery/** (source in [`docs/`](docs/)).
+
 > [!CAUTION]
 > Disclaimer: Each use is a different intellectual, geopolitical, and economic case. There is no guarantee that the guidance is valid for your case. And yes, surprise, it's not legal advice.
 
