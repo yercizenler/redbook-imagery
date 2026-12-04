@@ -87,6 +87,14 @@ The disclaimer banner and the end-of-page notice are added automatically. Please
 
 A Redbook is a short, practical, open guide to the resources that matter in a crisis, for a country, a city or a domain such as health facilities, water or shelter. Fork this repository, replace the pages in `docs/`, enable GitHub Pages (Settings → Pages → Source: GitHub Actions), and [tell us](https://github.com/yercizenler/redbook-imagery/issues) so we can link to it.
 
+## License
+
+The content of this repository and site is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You may share and adapt it, also commercially, as long as you give credit, for example: *"Redbook Imagery by Yer Çizenler and contributors, CC BY 4.0"*.
+
+By contributing, you agree that your contribution is published under the same license.
+
+Exceptions: the fonts in `docs/assets/fonts/` are under the SIL Open Font License (see the `*-OFL.txt` files there). Quotes, names and logos of other organizations remain with their owners.
+
 ## Maintainers
 
 [Yer Çizenler](https://yercizenler.org), a Turkish OpenStreetMap community. Get in touch through the website or an issue.
