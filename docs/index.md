@@ -7,13 +7,17 @@ Very high-resolution (<1 m) aerial and satellite imagery is crucial before and a
 !!! warning "Not legal advice, not legally binding"
     Each use is a different intellectual, geopolitical and economic case. Nothing here is legally binding, and there is no guarantee this guidance is valid for yours. Always verify licenses with the data provider. And please don't sue Batu. Read the [full disclaimer](disclaimer.md).
 
+!!! tip "Want to help map a crisis? Join HOT."
+    The [Humanitarian OpenStreetMap Team](https://www.hotosm.org/) coordinates mapping during disasters. Join their channels and projects instead of starting your own: see [Collaborate with HOT](collaborate.md).
+
 ## Start here
 
 | I need to… | Go to |
 |---|---|
 | Find imagery for an area hit by a disaster | [Find imagery](imagery.md) |
 | Know if I can trace it into OSM or use it in a report | [Licensing decoder](licensing.md) |
-| Join or coordinate with an ongoing response | [Who does what](organizations.md) |
+| Help map a crisis, the right way | [Collaborate with HOT](collaborate.md) |
+| Find who else is responding | [Who does what](organizations.md) |
 | See which events have open imagery right now | [Active events](events.md) |
 | Prepare for no internet: maps, references, local AI | [Working offline](offline.md) |
 | Understand where humanitarian mapping comes from | [History](history.md) |

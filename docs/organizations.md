@@ -4,7 +4,7 @@ The organizations below already coordinate imagery, mapping and data during cris
 
 | Organization | Role | How to plug in during a response |
 |---|---|---|
-| [Humanitarian OpenStreetMap Team (HOT)](https://www.hotosm.org/) | Coordinates OSM mapping, runs OAM, Tasking Manager, fAIr, Drone TM | Join a project on [Tasking Manager](https://tasks.hotosm.org); check imagery cleared for OSM |
+| [Humanitarian OpenStreetMap Team (HOT)](https://www.hotosm.org/) | Coordinates OSM mapping, runs OAM, Tasking Manager, fAIr, Drone TM | **Start here:** [Collaborate with HOT](collaborate.md): channels, activations, code of conduct |
 | [Missing Maps](https://www.missingmaps.org/) | Remote and field mapping of vulnerable areas (HOT, Red Cross, MSF) | Mapathons, Tasking Manager |
 | [OCHA Centre for Humanitarian Data / HDX](https://data.humdata.org) | Open humanitarian data platform and API ([HAPI](https://data.humdata.org/hapi)) | Search by country, publish your datasets as an organization |
 | [ReliefWeb](https://reliefweb.int/) (OCHA) | Reports and maps from all responders | Follow the disaster page; maps from MapAction, UNOSAT, CEMS land here |

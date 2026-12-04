@@ -32,6 +32,144 @@ copyright: 'Not legal advice. Not legally binding. Please don''t sue Batu. Conte
 
 plugins:
   - search
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: tr
+          name: Türkçe
+          build: true
+          nav_translations:
+            "Home": "Ana sayfa"
+            "Collaborate with HOT": "HOT ile iş birliği"
+            "Find imagery": "Görüntü bul"
+            "Licensing decoder": "Lisans rehberi"
+            "Who does what": "Kim ne yapıyor"
+            "History of humanitarian mapping": "İnsani haritacılığın tarihi"
+            "Active events": "Güncel olaylar"
+            "Working offline": "Çevrimdışı çalışma"
+            "Highlighted projects": "Öne çıkan projeler"
+            "Country notes": "Ülke notları"
+            "Contribute & make your own Redbook": "Katkı ve kendi Redbook'unuz"
+            "Disclaimer": "Feragatname"
+        - locale: ar
+          name: العربية
+          build: true
+          nav_translations:
+            "Home": "الرئيسية"
+            "Collaborate with HOT": "التعاون مع HOT"
+            "Find imagery": "البحث عن الصور"
+            "Licensing decoder": "دليل التراخيص"
+            "Who does what": "من يفعل ماذا"
+            "History of humanitarian mapping": "تاريخ رسم الخرائط الإنسانية"
+            "Active events": "الأحداث الجارية"
+            "Working offline": "العمل دون اتصال"
+            "Highlighted projects": "مشاريع مختارة"
+            "Country notes": "ملاحظات حسب البلد"
+            "Contribute & make your own Redbook": "المساهمة وإنشاء Redbook خاص بك"
+            "Disclaimer": "إخلاء المسؤولية"
+        - locale: fr
+          name: Français
+          build: true
+          nav_translations:
+            "Home": "Accueil"
+            "Collaborate with HOT": "Collaborer avec HOT"
+            "Find imagery": "Trouver des images"
+            "Licensing decoder": "Comprendre les licences"
+            "Who does what": "Qui fait quoi"
+            "History of humanitarian mapping": "Histoire de la cartographie humanitaire"
+            "Active events": "Événements en cours"
+            "Working offline": "Travailler hors ligne"
+            "Highlighted projects": "Projets à découvrir"
+            "Country notes": "Notes par pays"
+            "Contribute & make your own Redbook": "Contribuer et créer votre Redbook"
+            "Disclaimer": "Avertissement"
+        - locale: es
+          name: Español
+          build: true
+          nav_translations:
+            "Home": "Inicio"
+            "Collaborate with HOT": "Colaborar con HOT"
+            "Find imagery": "Encontrar imágenes"
+            "Licensing decoder": "Guía de licencias"
+            "Who does what": "Quién hace qué"
+            "History of humanitarian mapping": "Historia del mapeo humanitario"
+            "Active events": "Eventos activos"
+            "Working offline": "Trabajar sin conexión"
+            "Highlighted projects": "Proyectos destacados"
+            "Country notes": "Notas por país"
+            "Contribute & make your own Redbook": "Contribuir y crear tu Redbook"
+            "Disclaimer": "Aviso legal"
+        - locale: pt
+          name: Português
+          build: true
+          nav_translations:
+            "Home": "Início"
+            "Collaborate with HOT": "Colaborar com a HOT"
+            "Find imagery": "Encontrar imagens"
+            "Licensing decoder": "Guia de licenças"
+            "Who does what": "Quem faz o quê"
+            "History of humanitarian mapping": "História do mapeamento humanitário"
+            "Active events": "Eventos ativos"
+            "Working offline": "Trabalhar offline"
+            "Highlighted projects": "Projetos em destaque"
+            "Country notes": "Notas por país"
+            "Contribute & make your own Redbook": "Contribuir e criar o seu Redbook"
+            "Disclaimer": "Aviso legal"
+        - locale: sw
+          name: Kiswahili
+          build: true
+          nav_translations:
+            "Home": "Mwanzo"
+            "Collaborate with HOT": "Shirikiana na HOT"
+            "Find imagery": "Pata picha"
+            "Licensing decoder": "Mwongozo wa leseni"
+            "Who does what": "Nani anafanya nini"
+            "History of humanitarian mapping": "Historia ya uchoraji ramani wa kibinadamu"
+            "Active events": "Matukio ya sasa"
+            "Working offline": "Kufanya kazi bila mtandao"
+            "Highlighted projects": "Miradi muhimu"
+            "Country notes": "Maelezo ya nchi"
+            "Contribute & make your own Redbook": "Changia na unda Redbook yako"
+            "Disclaimer": "Kanusho"
+        - locale: bn
+          name: বাংলা
+          build: true
+          nav_translations:
+            "Home": "প্রথম পাতা"
+            "Collaborate with HOT": "HOT-এর সাথে সহযোগিতা"
+            "Find imagery": "ছবি খুঁজুন"
+            "Licensing decoder": "লাইসেন্স নির্দেশিকা"
+            "Who does what": "কে কী করে"
+            "History of humanitarian mapping": "মানবিক মানচিত্রায়নের ইতিহাস"
+            "Active events": "চলমান ঘটনা"
+            "Working offline": "অফলাইনে কাজ"
+            "Highlighted projects": "উল্লেখযোগ্য প্রকল্প"
+            "Country notes": "দেশভিত্তিক নোট"
+            "Contribute & make your own Redbook": "অবদান রাখুন ও নিজের Redbook তৈরি করুন"
+            "Disclaimer": "দাবিত্যাগ"
+        - locale: id
+          name: Bahasa Indonesia
+          build: true
+          nav_translations:
+            "Home": "Beranda"
+            "Collaborate with HOT": "Berkolaborasi dengan HOT"
+            "Find imagery": "Cari citra"
+            "Licensing decoder": "Panduan lisensi"
+            "Who does what": "Siapa melakukan apa"
+            "History of humanitarian mapping": "Sejarah pemetaan kemanusiaan"
+            "Active events": "Peristiwa terkini"
+            "Working offline": "Bekerja secara luring"
+            "Highlighted projects": "Proyek pilihan"
+            "Country notes": "Catatan per negara"
+            "Contribute & make your own Redbook": "Berkontribusi & buat Redbook Anda"
+            "Disclaimer": "Penafian"
   - offline
 
 markdown_extensions:
@@ -43,6 +181,7 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - Collaborate with HOT: collaborate.md
   - Find imagery: imagery.md
   - Licensing decoder: licensing.md
   - Who does what: organizations.md

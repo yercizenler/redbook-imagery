@@ -13,6 +13,9 @@ This repository is the source of that site. This README is about **helping build
 
 ## Contributing
 
+> [!TIP]
+> Want to help *map* a crisis rather than edit this guide? Join the [Humanitarian OpenStreetMap Team](https://www.hotosm.org/): [Slack](https://slack.hotosm.org/), [Tasking Manager](https://tasks.hotosm.org/), and our [Collaborate with HOT](https://yercizenler.github.io/redbook-imagery/collaborate.html) page.
+
 Corrections and additions are very welcome, especially from people who have worked through a response. You don't need to know MkDocs: every page is a plain Markdown file in [`docs/`](docs/).
 
 ### Quick edit (no setup)

@@ -86,3 +86,7 @@
 
 /* Pull quotes on the history page */
 [dir] .md-typeset blockquote { border-left: 4px solid var(--hot-red); color: inherit; font-size: 1.05em; }
+
+/* Auto-translation warning (non-English pages) */
+.rb-auto { font-weight: 700; }
+.rb-disclaimer .rb-auto { margin: 0 0 .5em; }

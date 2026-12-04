@@ -20,6 +20,7 @@ The serious version follows. It says the same thing with more words.
 - **Get qualified advice.** For anything with legal, financial, safety or reputational consequences, consult a lawyer and the data provider.
 - **Information about organizations is descriptive only.** Mentioning an organization, project or product is not an endorsement, partnership or claim to speak for it. Logos and names belong to their owners.
 - **Offline and AI tools.** Guidance on offline kits and local AI is informational. Small AI models make mistakes; never rely on them for medical, legal or safety-critical decisions.
+- **Translations.** Other language versions are machine-translated and may contain errors. The English version is authoritative.
 - **No warranty.** The site is provided "as is", without warranty of any kind. Authors and contributors accept no liability for any use of this information.
 
 ## Found an error?

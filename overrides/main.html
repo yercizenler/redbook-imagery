@@ -1,16 +1,86 @@
 {% extends "base.html" %}
 
+{#- Disclaimer texts per language. Non-English entries are machine-translated and say so ("auto"). -#}
+{% set rb = {
+  "en": {
+    "legal": "<strong>Not legal advice.</strong> Not even close. Nothing here is legally binding, and please do not sue Batu for whatever you do with it. Always check each image's license with its provider.",
+    "link": "The full (slightly) serious disclaimer",
+    "box": "<strong>Disclaimer, again, because we mean it.</strong> This page was written by volunteers with maps, not lawyers with invoices. It is not legal advice and not legally binding. It may be wrong, incomplete or out of date, because licenses change faster than we can type. Whatever you do with this, and whatever you get out of it, please do not sue Batu. Verify every license with the data provider and ask a real lawyer for your case."
+  },
+  "tr": {
+    "untr": "Bu sayfa henüz çevrilmedi; İngilizce sürüm gösteriliyor.",
+    "auto": "Bu sayfa İngilizceden otomatik olarak çevrilmiştir ve hatalar içerebilir. Geçerli olan İngilizce sürümdür.",
+    "legal": "<strong>Hukuki tavsiye değildir.</strong> Buradaki hiçbir bilgi yasal olarak bağlayıcı değildir; ne yaparsanız yapın lütfen Batu'ya dava açmayın. Her görüntünün lisansını sağlayıcısıyla doğrulayın.",
+    "link": "Tam feragatname",
+    "box": "<strong>Feragatname.</strong> Bu sayfa gönüllüler tarafından derlenmiş genel bilgidir; hukuki tavsiye değildir ve yasal olarak bağlayıcı değildir. Eksik veya güncel olmayabilir. Her lisansı ve izni veri sağlayıcısıyla doğrulayın ve durumunuz için bir avukata danışın. Bununla ne yaparsanız yapın, lütfen Batu'ya dava açmayın."
+  },
+  "ar": {
+    "untr": "لم تُترجم هذه الصفحة بعد؛ تُعرض النسخة الإنجليزية.",
+    "auto": "تُرجمت هذه الصفحة آلياً من الإنجليزية وقد تحتوي على أخطاء. النسخة الإنجليزية هي المرجع.",
+    "legal": "<strong>ليست استشارة قانونية.</strong> لا شيء هنا ملزم قانونياً، ونرجو ألّا تقاضي باتو مهما فعلت بهذه المعلومات. تحقق دائماً من ترخيص كل صورة لدى مزوّدها.",
+    "link": "إخلاء المسؤولية الكامل",
+    "box": "<strong>إخلاء مسؤولية.</strong> هذه الصفحة معلومات عامة جمعها متطوعون، وليست استشارة قانونية وليست ملزمة قانونياً. قد تكون ناقصة أو قديمة. تحقق من كل ترخيص وإذن لدى مزوّد البيانات واستشر محامياً مؤهلاً لحالتك. ومهما فعلت بها، نرجو ألّا تقاضي باتو."
+  },
+  "fr": {
+    "untr": "Cette page n'est pas encore traduite ; la version anglaise est affichée.",
+    "auto": "Cette page a été traduite automatiquement depuis l'anglais et peut contenir des erreurs. La version anglaise fait foi.",
+    "legal": "<strong>Ceci n'est pas un avis juridique.</strong> Rien ici n'a de valeur juridique contraignante, et merci de ne pas poursuivre Batu, quoi que vous fassiez de ces informations. Vérifiez toujours la licence de chaque image auprès de son fournisseur.",
+    "link": "Avertissement complet",
+    "box": "<strong>Avertissement.</strong> Cette page contient des informations générales rassemblées par des bénévoles ; ce n'est pas un avis juridique et elle n'a aucune valeur juridique contraignante. Elle peut être incomplète ou obsolète. Vérifiez chaque licence et autorisation auprès du fournisseur des données et consultez un avocat pour votre cas. Quoi que vous en fassiez, merci de ne pas poursuivre Batu."
+  },
+  "es": {
+    "untr": "Esta página aún no está traducida; se muestra la versión en inglés.",
+    "auto": "Esta página se tradujo automáticamente del inglés y puede contener errores. La versión en inglés es la de referencia.",
+    "legal": "<strong>No es asesoramiento legal.</strong> Nada de lo que hay aquí es legalmente vinculante y, por favor, no demandes a Batu por lo que hagas con esta información. Verifica siempre la licencia de cada imagen con su proveedor.",
+    "link": "Aviso legal completo",
+    "box": "<strong>Aviso legal.</strong> Esta página es información general recopilada por voluntarios; no es asesoramiento legal ni es legalmente vinculante. Puede estar incompleta o desactualizada. Verifica cada licencia y permiso con el proveedor de los datos y consulta a un abogado para tu caso. Hagas lo que hagas con esto, por favor no demandes a Batu."
+  },
+  "pt": {
+    "untr": "Esta página ainda não foi traduzida; é mostrada a versão em inglês.",
+    "auto": "Esta página foi traduzida automaticamente do inglês e pode conter erros. A versão em inglês é a de referência.",
+    "legal": "<strong>Não é aconselhamento jurídico.</strong> Nada aqui é juridicamente vinculativo e, por favor, não processe o Batu pelo que fizer com esta informação. Verifique sempre a licença de cada imagem com o seu fornecedor.",
+    "link": "Aviso legal completo",
+    "box": "<strong>Aviso legal.</strong> Esta página é informação geral reunida por voluntários; não é aconselhamento jurídico nem é juridicamente vinculativa. Pode estar incompleta ou desatualizada. Verifique cada licença e autorização com o fornecedor dos dados e consulte um advogado para o seu caso. Faça o que fizer com isto, por favor não processe o Batu."
+  },
+  "sw": {
+    "untr": "Ukurasa huu bado haujatafsiriwa; toleo la Kiingereza linaonyeshwa.",
+    "auto": "Ukurasa huu umetafsiriwa kiotomatiki kutoka Kiingereza na unaweza kuwa na makosa. Toleo la Kiingereza ndilo rasmi.",
+    "legal": "<strong>Huu si ushauri wa kisheria.</strong> Hakuna chochote hapa kinachofunga kisheria, na tafadhali usimshtaki Batu kwa lolote utakalofanya na taarifa hizi. Daima thibitisha leseni ya kila picha na mtoaji wake.",
+    "link": "Kanusho kamili",
+    "box": "<strong>Kanusho.</strong> Ukurasa huu ni taarifa za jumla zilizokusanywa na watu wa kujitolea; si ushauri wa kisheria na haufungi kisheria. Huenda haujakamilika au umepitwa na wakati. Thibitisha kila leseni na ruhusa na mtoaji wa data, na wasiliana na wakili kwa hali yako. Lolote utakalofanya na hili, tafadhali usimshtaki Batu."
+  },
+  "bn": {
+    "untr": "এই পৃষ্ঠাটি এখনো অনূদিত হয়নি; ইংরেজি সংস্করণ দেখানো হচ্ছে।",
+    "auto": "এই পৃষ্ঠাটি ইংরেজি থেকে স্বয়ংক্রিয়ভাবে অনূদিত এবং এতে ভুল থাকতে পারে। ইংরেজি সংস্করণটিই প্রামাণ্য।",
+    "legal": "<strong>এটি আইনি পরামর্শ নয়।</strong> এখানে কোনো কিছুই আইনগতভাবে বাধ্যতামূলক নয়, এবং এই তথ্য দিয়ে আপনি যা-ই করুন, দয়া করে বাতুর বিরুদ্ধে মামলা করবেন না। প্রতিটি ছবির লাইসেন্স সবসময় তার সরবরাহকারীর কাছে যাচাই করুন।",
+    "link": "পূর্ণ দাবিত্যাগ",
+    "box": "<strong>দাবিত্যাগ।</strong> এই পৃষ্ঠাটি স্বেচ্ছাসেবকদের সংগৃহীত সাধারণ তথ্য; এটি আইনি পরামর্শ নয় এবং আইনগতভাবে বাধ্যতামূলক নয়। এটি অসম্পূর্ণ বা পুরোনো হতে পারে। প্রতিটি লাইসেন্স ও অনুমতি তথ্য সরবরাহকারীর কাছে যাচাই করুন এবং আপনার ক্ষেত্রে একজন আইনজীবীর পরামর্শ নিন। এটি দিয়ে আপনি যা-ই করুন, দয়া করে বাতুর বিরুদ্ধে মামলা করবেন না।"
+  },
+  "id": {
+    "untr": "Halaman ini belum diterjemahkan; versi bahasa Inggris ditampilkan.",
+    "auto": "Halaman ini diterjemahkan secara otomatis dari bahasa Inggris dan mungkin mengandung kesalahan. Versi bahasa Inggris adalah acuan resmi.",
+    "legal": "<strong>Ini bukan nasihat hukum.</strong> Tidak ada apa pun di sini yang mengikat secara hukum, dan mohon jangan menuntut Batu atas apa pun yang Anda lakukan dengan informasi ini. Selalu periksa lisensi setiap citra kepada penyedianya.",
+    "link": "Penafian lengkap",
+    "box": "<strong>Penafian.</strong> Halaman ini berisi informasi umum yang dihimpun oleh relawan; bukan nasihat hukum dan tidak mengikat secara hukum. Isinya mungkin tidak lengkap atau sudah usang. Periksa setiap lisensi dan izin kepada penyedia data dan konsultasikan dengan pengacara untuk kasus Anda. Apa pun yang Anda lakukan dengan ini, mohon jangan menuntut Batu."
+  }
+} %}
+{% set lang = config.theme.language if config.theme.language in rb else "en" %}
+{% set t = rb[lang] %}
+{#- Untranslated pages fall back to the English file: say so instead of claiming a machine translation. -#}
+{% set src_locale = page.file.locale if page and page.file and page.file.locale else lang %}
+{% set note = (t.auto if src_locale == lang else t.untr) if lang != "en" else "" %}
+{% set disclaimer_url = (("" if lang == "en" else lang ~ "/") ~ "disclaimer.html") | url %}
+
 {% block announce %}
-  <strong>Not legal advice.</strong> Not even close. Nothing here is legally binding, and please do not sue Batu for whatever you do with it.
-  Always check each image's license with its provider. <a href="{{ 'disclaimer.html' | url }}">The full (slightly) serious disclaimer</a>
+  {% if note %}<span class="rb-auto">🌐 {{ note }}</span><br>{% endif %}
+  {{ t.legal }}
+  <a href="{{ disclaimer_url }}">{{ t.link }}</a>
 {% endblock %}
 
 {% block content %}
   {{ super() }}
   <aside class="rb-disclaimer" role="note">
-    <strong>Disclaimer, again, because we mean it.</strong> This page was written by volunteers with maps, not lawyers with invoices.
-    It is not legal advice and not legally binding. It may be wrong, incomplete or out of date, because licenses change faster than we can type.
-    Whatever you do with this, and whatever you get out of it, please do not sue Batu. Verify every license with the data provider and ask a real lawyer
-    for your case. <a href="{{ 'disclaimer.html' | url }}">Full disclaimer</a>
+    {% if note %}<p class="rb-auto">🌐 {{ note }}</p>{% endif %}
+    {{ t.box }} <a href="{{ disclaimer_url }}">{{ t.link }}</a>
   </aside>
 {% endblock %}
