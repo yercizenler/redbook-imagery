@@ -20,7 +20,6 @@
 | Başka kimlerin müdahale ettiğini bulmak | [Kim ne yapıyor](organizations.md) |
 | Şu anda hangi olaylar için açık görüntü olduğunu görmek | [Güncel olaylar](events.md) |
 | İnternetsiz çalışmaya hazırlanmak: haritalar, başvuru kaynakları, yerel yapay zekâ | [Çevrimdışı çalışma](offline.md) |
-| İnsani haritacılığın nereden geldiğini anlamak | [Tarih](history.md) |
 | Ülkem veya alanım için bir Redbook başlatmak | [Katkı](contribute.md) |
 
 ## Bu rehber neden var

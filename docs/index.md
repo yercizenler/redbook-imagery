@@ -20,7 +20,6 @@ Very high-resolution (<1 m) aerial and satellite imagery is crucial before and a
 | Find who else is responding | [Who does what](organizations.md) |
 | See which events have open imagery right now | [Active events](events.md) |
 | Prepare for no internet: maps, references, local AI | [Working offline](offline.md) |
-| Understand where humanitarian mapping comes from | [History](history.md) |
 | Start a Redbook for my country or field | [Contribute](contribute.md) |
 
 ## Why this exists

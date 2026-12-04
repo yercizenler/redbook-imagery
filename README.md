@@ -32,7 +32,6 @@ Corrections and additions are very welcome, especially from people who have work
 | Report a disaster with open imagery | [`docs/events.md`](docs/events.md) | One table row: event, date, where the imagery is, where maps/data are. |
 | Share country experience | [`docs/countries.md`](docs/countries.md) | Who publishes imagery, under which license, who to contact. |
 | Add an organization | [`docs/organizations.md`](docs/organizations.md) | What they do and *how to plug in during a response*. |
-| Add a history milestone | [`docs/history.md`](docs/history.md) | Quote only what you checked against the source, and cite it with page numbers. |
 | Add an offline tool or kit | [`docs/offline.md`](docs/offline.md) | Say what hardware it needs and whether it worked for you in the field. |
 | Highlight a project | [`docs/projects.md`](docs/projects.md) | Open projects that help in crises. |
 | Fix a licensing summary | [`docs/licensing.md`](docs/licensing.md) | Link the provider's license or written permission. |

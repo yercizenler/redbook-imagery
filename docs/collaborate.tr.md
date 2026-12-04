@@ -64,7 +64,6 @@ Bunlar HOT'un ve OSM Vakfı'nın kendi yönergelerinden gelir. Asıllarını oku
 - [LearnOSM](https://learnosm.org/): HOT'un birçok dilde ücretsiz eğitim materyalleri
 - [Tasking Manager öğrenme sayfaları](https://tasks.hotosm.org/learn/map)
 - [MapSwipe](https://mapswipe.org/): telefonunuzdan dakikalar içinde yardım edin
-- Daha geniş tablo için bu sitedeki [tarih sayfası](history.md)
 
 ## 6. Görüntülerinizi HOT'a getirin
 

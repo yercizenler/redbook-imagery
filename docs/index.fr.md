@@ -20,7 +20,6 @@ L'imagerie aérienne et satellitaire à très haute résolution (<1 m) est cruci
 | Savoir qui d'autre intervient | [Qui fait quoi](organizations.md) |
 | Voir quels événements ont des images ouvertes en ce moment | [Événements en cours](events.md) |
 | Me préparer à travailler sans Internet : cartes, références, IA locale | [Travailler hors ligne](offline.md) |
-| Comprendre d'où vient la cartographie humanitaire | [Histoire](history.md) |
 | Lancer un Redbook pour mon pays ou mon domaine | [Contribuer](contribute.md) |
 
 ## Pourquoi ce guide existe

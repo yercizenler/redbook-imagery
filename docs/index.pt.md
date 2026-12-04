@@ -20,7 +20,6 @@ As imagens aéreas e de satélite de muito alta resolução (<1 m) são cruciais
 | Saber quem mais está a responder | [Quem faz o quê](organizations.md) |
 | Ver que eventos têm imagens abertas neste momento | [Eventos ativos](events.md) |
 | Preparar-me para trabalhar sem internet: mapas, referências, IA local | [Trabalhar offline](offline.md) |
-| Perceber de onde vem o mapeamento humanitário | [História](history.md) |
 | Criar um Redbook para o meu país ou a minha área | [Contribuir](contribute.md) |
 
 ## Porque existe este guia

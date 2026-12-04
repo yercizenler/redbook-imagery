@@ -64,7 +64,6 @@ Hal-hal ini berasal dari pedoman HOT dan OSM Foundation sendiri. Bacalah versi a
 - [LearnOSM](https://learnosm.org/): materi pelatihan gratis dari HOT, dalam banyak bahasa
 - [Halaman belajar Tasking Manager](https://tasks.hotosm.org/learn/map)
 - [MapSwipe](https://mapswipe.org/): bantu dalam hitungan menit dari ponsel Anda
-- [Halaman sejarah](history.md) di situs ini, untuk gambaran besarnya
 
 ## 6. Bawa citra Anda ke HOT
 

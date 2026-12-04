@@ -64,7 +64,6 @@ These come from HOT's and the OSM Foundation's own guidelines. Read the original
 - [LearnOSM](https://learnosm.org/): HOT's free training materials, in many languages
 - [Tasking Manager learn pages](https://tasks.hotosm.org/learn/map)
 - [MapSwipe](https://mapswipe.org/): help in minutes from your phone
-- [HOT's history page](history.md) on this site, for the bigger picture
 
 ## 6. Bring imagery to HOT
 

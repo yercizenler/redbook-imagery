@@ -20,7 +20,6 @@ Las imágenes aéreas y satelitales de muy alta resolución (<1 m) son cruciales
 | Saber quién más está respondiendo | [Quién hace qué](organizations.md) |
 | Ver qué eventos tienen imágenes abiertas ahora mismo | [Eventos activos](events.md) |
 | Prepararme para trabajar sin internet: mapas, referencias, IA local | [Trabajar sin conexión](offline.md) |
-| Entender de dónde viene el mapeo humanitario | [Historia](history.md) |
 | Crear un Redbook para mi país o mi campo | [Contribuir](contribute.md) |
 
 ## Por qué existe esta guía

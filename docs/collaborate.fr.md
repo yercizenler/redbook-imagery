@@ -64,7 +64,6 @@ Ces points viennent des lignes directrices de HOT et de la Fondation OSM. Lisez 
 - [LearnOSM](https://learnosm.org/) : supports de formation gratuits de HOT, en de nombreuses langues
 - [Pages d'apprentissage du Tasking Manager](https://tasks.hotosm.org/learn/map)
 - [MapSwipe](https://mapswipe.org/) : aidez en quelques minutes depuis votre téléphone
-- La [page Histoire](history.md) de ce site, pour la vue d'ensemble
 
 ## 6. Apportez vos images à HOT
 

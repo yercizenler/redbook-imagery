@@ -64,7 +64,6 @@
 - [LearnOSM](https://learnosm.org/): مواد تدريب مجانية من HOT بلغات عديدة
 - [صفحات التعلم في Tasking Manager](https://tasks.hotosm.org/learn/map)
 - [MapSwipe](https://mapswipe.org/): ساعد خلال دقائق من هاتفك
-- [صفحة التاريخ](history.md) في هذا الموقع لفهم الصورة الأشمل
 
 ## 6. قدّم صورك إلى HOT
 

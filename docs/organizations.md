@@ -22,16 +22,3 @@ The organizations below already coordinate imagery, mapping and data during cris
 | [HeiGIT](https://heigit.org/), [GRID3](https://grid3.org/), [WorldPop](https://www.worldpop.org/) | Open population, settlement and OSM analytics | Open datasets |
 | [Yer Çizenler](https://yercizenler.org) | Turkish OSM community; imagery processing for OAM | Contact for Turkey-specific guidance |
 
-## A short history
-
-For the longer story, from 1755 Lisbon to Haiti 2010, see [History of humanitarian mapping](history.md).
-
-
-- **2005–2009** — the idea of a humanitarian OSM team is named and first presented ([history](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/History)).
-- **2010** — after the Haiti earthquake, volunteers map Port-au-Prince from freshly released imagery in days. HOT is incorporated as a nonprofit.
-- **2010s** — Tasking Manager, Missing Maps and OpenAerialMap make remote humanitarian mapping routine. Studies credit it with tens of millions of buildings added to OSM.
-- **2023** — Türkiye–Syria earthquakes: Maxar open data, processed by volunteers including Yer Çizenler, flows through OAM to mappers.
-- **2025–2026** — AI-assisted mapping (fAIr) and community drone capture (Drone TM) become part of responses; OAM is rebuilt. At the same time, funding cuts shrink GIS capacity at MapAction and others, and up-to-date crisis data on HDX falls from 74% to 68% ([State of Open Humanitarian Data 2026](https://centre.humdata.org/the-state-of-open-humanitarian-data-2026/)).
-
-!!! info "Help wanted"
-    This history is short on purpose. Add milestones you know via a pull request.

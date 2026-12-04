@@ -20,7 +20,6 @@ Citra udara dan satelit beresolusi sangat tinggi (<1 m) sangat penting sebelum d
 | Mengetahui siapa lagi yang sedang merespons | [Siapa melakukan apa](organizations.md) |
 | Melihat peristiwa mana yang memiliki citra terbuka saat ini | [Peristiwa terkini](events.md) |
 | Bersiap bekerja tanpa internet: peta, referensi, AI lokal | [Bekerja secara luring](offline.md) |
-| Memahami asal-usul pemetaan kemanusiaan | [Sejarah](history.md) |
 | Memulai Redbook untuk negara atau bidang saya | [Berkontribusi](contribute.md) |
 
 ## Mengapa panduan ini ada

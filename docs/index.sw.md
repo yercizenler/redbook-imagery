@@ -20,7 +20,6 @@ Picha za angani na za satelaiti zenye ubora wa juu sana (chini ya mita 1) ni muh
 | Kujua nani mwingine anashughulikia | [Nani anafanya nini](organizations.md) |
 | Kuona matukio yenye picha huria kwa sasa | [Matukio ya sasa](events.md) |
 | Kujiandaa kufanya kazi bila mtandao: ramani, marejeo, AI ya ndani | [Kufanya kazi bila mtandao](offline.md) |
-| Kuelewa chimbuko la uchoraji ramani wa kibinadamu | [Historia](history.md) |
 | Kuanzisha Redbook kwa nchi yangu au fani yangu | [Changia](contribute.md) |
 
 ## Kwa nini mwongozo huu upo

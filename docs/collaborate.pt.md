@@ -64,7 +64,6 @@ Isto vem das próprias diretrizes da HOT e da Fundação OSM. Leia os originais:
 - [LearnOSM](https://learnosm.org/): materiais de formação gratuitos da HOT, em muitas línguas
 - [Páginas de aprendizagem do Tasking Manager](https://tasks.hotosm.org/learn/map)
 - [MapSwipe](https://mapswipe.org/): ajude em minutos a partir do telemóvel
-- A [página de História](history.md) deste site, para uma visão geral
 
 ## 6. Traga as suas imagens para a HOT
 

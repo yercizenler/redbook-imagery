@@ -56,7 +56,7 @@ HOT's [Activation Working Group](https://wiki.openstreetmap.org/wiki/Humanitaria
 
 ## Add or update an event (pull request guide)
 
-This page changes only through pull requests on [GitHub](https://github.com/yercizenler/redbook-imagery). A bot checks HOT's sources regularly and opens pull requests too. People are just as welcome, and usually faster.
+This page changes only through pull requests on [GitHub](https://github.com/yercizenler/redbook-imagery). A bot checks HOT's sources every day, opens pull requests and merges them once the automated tests pass. People are just as welcome, and usually faster.
 
 ### 1. Check that it qualifies
 
@@ -82,6 +82,7 @@ This page changes only through pull requests on [GitHub](https://github.com/yerc
 
 - **Title:** `events: add <event>`, `events: close <event>` or `events: update <event>`.
 - **Description:** paste the HOT link you used as the source, plus the imagery license link if you added imagery.
+- Automated tests check the table format, dates, HOT links and hashtags, then build the site. You can run them yourself with `python tests/check_events.py`.
 - Pages in other languages fall back to this English page, so you don't need to translate anything.
 
 A maintainer checks it against HOT's sources and merges it. Thank you!

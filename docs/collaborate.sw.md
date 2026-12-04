@@ -64,7 +64,6 @@ Haya yanatoka kwenye miongozo ya HOT na ya Wakfu wa OSM wenyewe. Soma nakala asi
 - [LearnOSM](https://learnosm.org/): nyenzo za mafunzo za bure za HOT, kwa lugha nyingi
 - [Kurasa za kujifunza za Tasking Manager](https://tasks.hotosm.org/learn/map)
 - [MapSwipe](https://mapswipe.org/): saidia ndani ya dakika chache kutoka kwenye simu yako
-- [Ukurasa wa historia](history.md) kwenye tovuti hii, kwa picha kubwa zaidi
 
 ## 6. Leta picha zako kwa HOT
 

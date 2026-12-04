@@ -64,7 +64,6 @@ HOT দুর্যোগে সাড়াদান পরিচালনা �
 - [LearnOSM](https://learnosm.org/): HOT-এর বিনামূল্যের প্রশিক্ষণ উপকরণ, বহু ভাষায়
 - [Tasking Manager শেখার পৃষ্ঠা](https://tasks.hotosm.org/learn/map)
 - [MapSwipe](https://mapswipe.org/): আপনার ফোন থেকে কয়েক মিনিটেই সাহায্য করুন
-- বড় চিত্রের জন্য এই সাইটের [ইতিহাস পৃষ্ঠা](history.md)
 
 ## ৬. আপনার ছবি HOT-এর কাছে আনুন
 
