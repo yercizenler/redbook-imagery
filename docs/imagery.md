@@ -29,7 +29,7 @@ Most very high-resolution imagery comes from governments or private companies (A
 
 [OpenAerialMap](https://openaerialmap.org) (OAM) was started by the [Humanitarian OpenStreetMap Team](https://www.hotosm.org/) to distribute free-licensed imagery during disasters, and is maintained with [Kontur](https://www.kontur.io/). It clarifies licensing and distributes data efficiently. Volunteers monitor events and upload data. During responses, HOT uses Kontur's [mosaic layer](https://www.kontur.io/solutions/global-orthomosaic-layer/) to edit OSM collaboratively.
 
-In 2026 HOT is rebuilding OAM around STAC ([talk](https://talks.osgeo.org/foss4g-na-2026/talk/JM7QT9/)). Its imagery feeds [fAIr](https://fair.hotosm.org), HOT's AI-assisted mapping tool.
+OAM v2 was developed by [Development Seed](https://developmentseed.org/) ([announcement](https://www.hotosm.org/en/news/openaerialmap-v2-faster-better-imagery-access-for-humanitarian-mapping/)). In 2026 HOT is rebuilding OAM around STAC ([talk](https://talks.osgeo.org/foss4g-na-2026/talk/JM7QT9/)). Its imagery feeds [fAIr](https://fair.hotosm.org), HOT's AI-assisted mapping tool.
 
 ## Vantor Open Data Program
 
@@ -55,7 +55,7 @@ Planet is responsive during disasters. Contact them through the [disaster data p
 
 ## International Charter
 
-During major disasters, space agencies and providers coordinate acquisitions through the [International Charter Space and Major Disasters](https://disasterscharter.org). You can see activations publicly, but data goes only to [authorized users](https://disasterscharter.org/web/guest/how-to-register-as-a-user). [UNOSAT](https://unitar.org/sustainable-development-goals/satellite-analysis-and-applied-research) often turns it into damage assessments published on [HDX](https://data.humdata.org) and [ReliefWeb](https://reliefweb.int).
+During major disasters, space agencies and providers coordinate acquisitions through the [International Charter Space and Major Disasters](https://disasterscharter.org/web/guest/about-the-charter). You can see activations publicly, but data goes only to [authorized users](https://disasterscharter.org/web/guest/how-to-register-as-a-user). [UNOSAT](https://unitar.org/sustainable-development-goals/satellite-analysis-and-applied-research) often turns it into damage assessments published on [HDX](https://data.humdata.org) and [ReliefWeb](https://reliefweb.int).
 
 ## Esri World Imagery
 

@@ -2,6 +2,8 @@
 
 Whether you may use an image depends on your use case, where you are, your budget, and many entangled legal systems. If you use imagery without proper rights, the provider can claim copyright infringement.
 
+[Creative Commons licenses](https://creativecommons.org/share-your-work/cclicenses/) usually let people create derivative works from imagery and publish them. Recommended types are listed by the [GEO Data and Knowledge Working Group](https://earthobservations.org/organization/working-groups/geo-data-working-group).
+
 Good background: [GEO licensing guidance](https://gkhub.earthobservations.org/packages/p0zg8-02b56) and Joe Morrison's [The commercial satellite imagery business model is broken](https://joemorrison.medium.com/the-commercial-satellite-imagery-business-model-is-broken-6f0e437ec29d).
 
 ## What each license typically allows

@@ -1,96 +1,92 @@
 # Red Book for Free Imagery <a href='https://yercizenler.org'><img src='https://yercizenler.org/wp-content/uploads/2018/09/yer-cizenlerlogo.png' align="right" height="139" /></a>
 
-Very high-resolution (<1m) aerial and satellite imagery is crucial in pre- and post-disaster scenarios. However, the licenses associated with these images often restrict their use, making them legally inaccessible for most purposes. This document aims to provide you, the GIS professionals, disaster response organizations, and individuals seeking access to very high-resolution aerial and satellite imagery, with a guide to imagery sources that offer licenses, allowing for a wide range of use cases, especially during a crisis. We focus on very high-resolution imagery, as it is usually required to digitize physical features for maps like [OpenStreetMap](https://www.openstreetmap.org).
+A field guide to crisis imagery: who has it, what you may do with it, who to work with, and how to keep working when the internet is gone.
 
-> [!TIP]
-> Read this guide as a website, with history, offline tools and more: **https://yercizenler.github.io/redbook-imagery/** (source in [`docs/`](docs/)).
+### 📖 Read it at **[yercizenler.github.io/redbook-imagery](https://yercizenler.github.io/redbook-imagery/)**
+
+This repository is the source of that site. This README is about **helping build it**.
 
 > [!CAUTION]
-> Disclaimer: Each use is a different intellectual, geopolitical, and economic case. There is no guarantee that the guidance is valid for your case. And yes, surprise, it's not legal advice.
+> **Not legal advice. Not even close.** Nothing in this repository or on the site is legally binding. It is general information compiled by volunteers with maps, not lawyers with invoices, and it may be wrong, incomplete or out of date. Licenses and open data programs change without notice: always verify every license and permission with the data provider, and ask a qualified lawyer for your case.
+>
+> **Please do not sue Batu**, or anyone else at Yer Çizenler or among the contributors, for whatever you do with this information or whatever you get out of it. Full text: [Disclaimer](https://yercizenler.github.io/redbook-imagery/disclaimer.html).
 
-> [!NOTE]
-> Feel free to add your experience and tips for countries and use cases in the details section.
+## Contributing
 
-#### Table of Contents
-- [Where is Imagery?](#where-is-imagery)
-- [Data Licensing](#data-licensing)
-- [Where is Free Imagery?](#where-is-free-imagery)
-- [Details](#details)
-  - [Use-case specific](#use-case-specific-details)
-  - [Country specific](#country-specific-details)
+Corrections and additions are very welcome, especially from people who have worked through a response. You don't need to know MkDocs: every page is a plain Markdown file in [`docs/`](docs/).
 
-## Where is Imagery?
-Currently, there are many providers for very high-resolution imagery (via satellites, aerial vehicles, drones, etc). Governments or private companies (in close relations with governments), such as Airbus, Vantor (formerly Maxar), Planet, and many others, operate in space or in the air. Both governments and private companies usually distribute data with 3rd-party companies or institutions. It's not easy to access them without the distributors. There are also community-driven initiatives such as [OpenAerialMap](https://openaerialmap.org), where people publish their proprietary imagery under free licenses or as already free-licensed data.
+### Quick edit (no setup)
 
-During disasters, many satellite providers contact [International Disaster Charter](https://disasterscharter.org/web/guest/about-the-charter) to align on imagery acquisitions. Although you can see the images acquired on the activations, the charter does share data with you if you meet the criteria mentioned [here](https://disasterscharter.org/web/guest/how-to-register-as-a-user). Governments, local initiatives, and international NGOs also operate imaging with aerial vehicles and drones. Most of the images are under proprietary rights, limiting many of the use cases for public initiatives. Batu gave a talk about this [here](https://www.youtube.com/watch?v=JO0ukEIBMkg).
+1. Open the page on the site and click the ✏️ edit icon at the top right, or open the file in [`docs/`](docs/) on GitHub.
+2. Edit in the browser and choose **Propose changes**.
+3. Open the pull request. A maintainer reviews and merges it, and the site updates by itself.
 
-There is now [Common Space](https://www.commonspace.world/), which strives to solve this problem for Humanity. The authors of this document think strictly that we are all Humans.
+### What we're looking for
 
-## Data Licensing
-Depending on your use case, in which part of the Earth you are, your budget, and many other entangled legal and bureaucratic systems, you are not free to use the imagery you see on your screen. For our scope, [this guidance](https://gkhub.earthobservations.org/packages/p0zg8-02b56) and [this article](https://joemorrison.medium.com/the-commercial-satellite-imagery-business-model-is-broken-6f0e437ec29d) are a nice summary of the issues related to legal and economic boundaries. If you use imagery without proper rights, it's up to the providers to claim copyright infringement.
+| You want to… | Edit | Tips |
+|---|---|---|
+| Add or correct an imagery source | [`docs/imagery.md`](docs/imagery.md) | Add a row to the table **and** a short section. Link the license text itself. |
+| Report a disaster with open imagery | [`docs/events.md`](docs/events.md) | One table row: event, date, where the imagery is, where maps/data are. |
+| Share country experience | [`docs/countries.md`](docs/countries.md) | Who publishes imagery, under which license, who to contact. |
+| Add an organization | [`docs/organizations.md`](docs/organizations.md) | What they do and *how to plug in during a response*. |
+| Add a history milestone | [`docs/history.md`](docs/history.md) | Quote only what you checked against the source, and cite it with page numbers. |
+| Add an offline tool or kit | [`docs/offline.md`](docs/offline.md) | Say what hardware it needs and whether it worked for you in the field. |
+| Highlight a project | [`docs/projects.md`](docs/projects.md) | Open projects that help in crises. |
+| Fix a licensing summary | [`docs/licensing.md`](docs/licensing.md) | Link the provider's license or written permission. |
 
-Usually, [Creative Commons licenses](https://creativecommons.org/share-your-work/cclicenses/) enable people to create derivative works based on the imagery and publish them publicly. Recommended types are listed by [GEO Data and Knowledge Working Group](https://earthobservations.org/organization/working-groups/geo-data-working-group) in [this guide](https://gkhub.earthobservations.org/packages/p0zg8-02b56) Imagery providers are encouraged to publish their data with such licenses so that the people can take action with minimal legal concerns. If the imagery does not have such a license, it's best to specify your use case in the permit.
+You can also [open an issue](https://github.com/yercizenler/redbook-imagery/issues) if you'd rather not edit yourself.
 
-## Where is Free Imagery?
-Only in some places. The sources below are usually the only ones if your government does not share imagery with the public.
+### Writing guidelines
 
-#### Sources
-- [OpenAerialMap](#OpenAerialMap)
-- [Vantor Open Data Program](#Vantor-Open-Data-Program)
-- [Planet](#Planet)
-- [Esri World Imagery](#Esri-World-Imagery)
-- [Microsoft Bing](#Microsoft-Bing)
-- [Others](#Others)
+- **Link the primary source.** Licenses, program pages and announcements beat blog posts and summaries.
+- **Say when you checked.** Programs change fast. Add a month and year to claims that can go stale, e.g. "(checked Dec 2026)".
+- **Describe, don't promise.** Write "Vantor releases event imagery under CC BY-NC 4.0", not "you can use Vantor imagery". The site must never read like permission or legal advice.
+- **Keep it short and practical.** Someone reading this during a disaster needs *where*, *what license* and *who to contact*.
+- **Respect copyright.** Short quotes with attribution only; don't paste whole articles. Only add images or logos you are allowed to redistribute.
+- **Protect people.** Don't add data or imagery that could expose vulnerable people. Follow the [humanitarian data principles](https://www.hotosm.org/data-principles/).
+- **Plain English.** Many readers use English as a second language. Translations are welcome; open an issue to coordinate.
 
-### OpenAerialMap
-<a href='https://openaerialmap.org'><img src='https://openaerialmap.org/assets/graphics/meta/oam-logo-h-pos.svg' align="right" height="100" width="200" /></a>
-[OpenAerialMap](https://openaerialmap.org) is a great platform initiated by [Humanitarian OpenStreetMap Team](https://www.hotosm.org/) and maintained by [Kontur](https://www.kontur.io/) to distribute free licensed data during disasters. The platform clarifies licensing issues and distributes data efficiently, so you can focus less on technical details. There are volunteers like us to monitor the events and upload data to OAM.
+### Run the site locally
 
-During disasters, HOT representatives usually use the OAM base map to collaboratively edit [OpenStreetMap](https://www.openstreetmap.org) Point of Interest (POI) data thanks to [the mosaic layer](https://www.kontur.io/solutions/global-orthomosaic-layer/) provided by Kontur. OAM is another development round by [Development Seed](https://developmentseed.org/), as announced [here](https://www.hotosm.org/en/news/openaerialmap-v2-faster-better-imagery-access-for-humanitarian-mapping/).
+For bigger changes, preview before you open a pull request:
 
-### Vantor Open Data Program
-<a href='https://vantor.com/company/open-data-program'><img src='https://upload.wikimedia.org/wikipedia/commons/7/78/Vantor_logo.svg' align="right" height="100" width="200" /></a>
-[Vantor Open Data Program](https://vantor.com/company/open-data-program) is by far the most helpful program offering satellite imagery with a [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) license, which [enables](https://maxar-marketing.s3.amazonaws.com/files/downloads/119757_opendataprotocol_2020_04.pdf) crucial use cases such as digitizing features to upload to [OpenStreetMap](https://www.openstreetmap.org). Thanks to the volunteers who upload, you can usually access their imagery on OpenAerialMap.
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/mkdocs serve          # http://127.0.0.1:8000, reloads on save
+```
 
-There is now a good tool called [GeoLibre](https://geolibre.app/) integrated this data source, as explained [here](https://www.youtube.com/watch?v=KHWnYTfO_R0).
+Check that it builds without warnings, the same way CI does:
 
-Vantor used to be called Maxar.
+```bash
+.venv/bin/mkdocs build --strict
+```
 
-### Planet
-<a href='https://www.planet.com/disasterdata/'><img src='https://upload.wikimedia.org/wikipedia/commons/3/39/Planet_logo_New.png' align="right" height="100" width="200" /></a>
-Planet does not share data as openly as Maxar, but they are quite active and responsive during disasters and likely to share data with you if you are after using data for public benefit. You should contact them through their [disaster data page](https://www.planet.com/disasterdata/). For the first time [here](https://www.linkedin.com/posts/andrew-hassanali_dear-humanitarian-colleagues-with-devastating-share-7476409828630921216-avBh/?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbfwgcBp2dp0x5Gf53TmAL-3WWv4kttl98), they announced [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) license but without any specificity for [OpenStreetMap](https://www.openstreetmap.org) use.
+### Project structure
 
-### Esri World Imagery
-<a href='https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9#overview'><img src='https://upload.wikimedia.org/wikipedia/de/4/46/ESRI_Logo.svg?utm_source=de.wikipedia.org&utm_campaign=imageinfo&utm_content=original' align="right" height="40" width="200" /></a>
-Esri enables users on [OpenStreetMap](https://www.openstreetmap.org) to edit POIs using their base map, as mentioned [here](https://wiki.openstreetmap.org/wiki/Esri). You can and should facilitate OpenStreetMap for many use cases. They usually have pre-event images.
+```
+docs/                 Site content, one Markdown file per page
+docs/assets/hot.css   Colors and fonts from the HOT design system (hotosm/ui)
+docs/assets/fonts/    Archivo and Barlow, OFL-licensed, served locally for offline use
+overrides/main.html   Disclaimer banner and notice shown on every page
+mkdocs.yml            Site settings and navigation (add new pages to `nav`)
+.github/workflows/    Builds the site, deploys to GitHub Pages, uploads an offline copy
+```
 
-### Microsoft Bing
-<a href='https://www.bing.com/maps/'><img src='https://upload.wikimedia.org/wikipedia/commons/e/e8/Microsoft_Bing_logo.svg' align="right" height="40" width="200" /></a>
-Bing enables users on [OpenStreetMap](https://www.openstreetmap.org) to edit POIs using their base map, as mentioned [here](https://wiki.openstreetmap.org/wiki/Bing_Maps). You can and should facilitate OpenStreetMap for many use cases. They usually have pre-event images and are evaluated as not very good.
+Every push to `main` rebuilds and deploys the site. Each run also uploads the whole site as a `site` artifact under [Actions](https://github.com/yercizenler/redbook-imagery/actions): unzip it and open `index.html` to use it without internet.
 
-### Others
-Some governments already provide imagery to [OpenStreetMap](https://www.openstreetmap.org) editors or have open data programs. If you don't have an open data program, you'll likely need to handle complex communication steps to obtain access. It's worth mentioning new providers such as [Umbra](https://umbra.space/), which is now manipulating the industry with courageous [licensing offerings](https://joemorrison.substack.com/p/how-to-change-an-industry).
+### Adding a new page
 
-## Details
+1. Create `docs/your-page.md`.
+2. Add it to `nav:` in [`mkdocs.yml`](mkdocs.yml).
+3. Run `mkdocs build --strict` to catch broken links.
 
-### Use-case Specific Details
+The disclaimer banner and the end-of-page notice are added automatically. Please don't remove them.
 
-#### Cases
-- [Using data to edit POIs in OpenStreetMap](#Using-data-to-edit-POIs-in-OpenStreetMap)
+## Make your own Redbook
 
-#### Using data to edit POIs in OpenStreetMap
-During disasters, it's best to sync with [Humanitarian OpenStreetMap Team](https://www.hotosm.org/) representatives to determine which license is required for imagery to edit POIs and upload to [OpenStreetMap](https://www.openstreetmap.org). For other use cases, you can find further details in [wiki](https://wiki.openstreetmap.org/) for resources.
+A Redbook is a short, practical, open guide to the resources that matter in a crisis, for a country, a city or a domain such as health facilities, water or shelter. Fork this repository, replace the pages in `docs/`, enable GitHub Pages (Settings → Pages → Source: GitHub Actions), and [tell us](https://github.com/yercizenler/redbook-imagery/issues) so we can link to it.
 
+## Maintainers
 
-### Country Specific Details
-
-#### Countries
-- [:de: Germany](#Germany)
-- [:tr: Turkey](#Turkey)
-
-### Germany
-Germany is probably the best country advocating free data. You can find aerial images in OSM if you'd like to edit. Bundesamt für Kartographie und Geodäsie contributes to OSM ([wiki page](https://wiki.openstreetmap.org/wiki/DE:Bundesamt_f%C3%BCr_Kartographie_und_Geod%C3%A4sie)). You can find their open data center [here](https://gdz.bkg.bund.de/). If you'd like to download the images, you probably need to find the responsible body within a province. For example, Bayerische
-Vermessungsverwaltung releases 40cm orthophotos in [here](https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=dop40).
-
-### Turkey
-The Turkish government doesn't have an open imagery program, and it's also not very easy to access data. Feel free to contact the members of Yercizenler for further guidance.
+[Yer Çizenler](https://yercizenler.org), a Turkish OpenStreetMap community. Get in touch through the website or an issue.
