@@ -5,7 +5,7 @@
 Very high-resolution (<1 m) aerial and satellite imagery is crucial before and after disasters. Its licenses often make it legally unusable for most purposes. This guide is for GIS professionals, disaster response organizations and individuals who need imagery they are allowed to use, especially to map features in [OpenStreetMap](https://www.openstreetmap.org).
 
 !!! warning "Not legal advice, not legally binding"
-    Each use is a different intellectual, geopolitical and economic case. Nothing here is legally binding, and there is no guarantee this guidance is valid for yours. Always verify licenses with the data provider. Read the [full disclaimer](disclaimer.md).
+    Each use is a different intellectual, geopolitical and economic case. Nothing here is legally binding, and there is no guarantee this guidance is valid for yours. Always verify licenses with the data provider. And please don't sue Batu. Read the [full disclaimer](disclaimer.md).
 
 ## Start here
 

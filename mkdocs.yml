@@ -28,7 +28,7 @@ theme:
 extra_css:
   - assets/hot.css
 
-copyright: Not legal advice. Nothing on this site is legally binding. Content by Yer Çizenler and contributors.
+copyright: Not legal advice. Not legally binding. Please don't sue Batu. Content by Yer Çizenler and contributors.
 
 plugins:
   - search

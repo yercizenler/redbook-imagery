@@ -3,6 +3,14 @@
 !!! danger "Nothing on this site is legally binding"
     Redbook Imagery is general information compiled by volunteers. It is **not legal advice**, it creates **no rights or obligations**, and it **cannot be relied on** as permission to use any data.
 
+## The short version
+
+We are mappers, not lawyers. If you read this site, trace a building, win an award, lose a court case, or accidentally start a satellite company: that's on you.
+
+**Please do not sue Batu.** Not for what you do with this information, not for what you get out of it, not for what you don't get out of it. Batu has maps to draw. Same goes for everyone else at Yer Çizenler and every contributor.
+
+The serious version follows. It says the same thing with more words.
+
 ## What this means for you
 
 - **Licenses are set by providers, not by us.** Only the license attached to an image or dataset, or a written permission from its owner, tells you what you may do with it. Our summaries may be wrong, simplified or out of date.
