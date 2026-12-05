@@ -29,7 +29,7 @@ Corrections and additions are very welcome, especially from people who have work
 | You want to… | Edit | Tips |
 |---|---|---|
 | Add or correct an imagery source | [`docs/imagery.md`](docs/imagery.md) | Add a row to the table **and** a short section. Link the license text itself. |
-| Report a disaster with open imagery | [`docs/events.md`](docs/events.md) | One table row: event, date, where the imagery is, where maps/data are. |
+| Report a disaster with open imagery | [`docs/events.md`](docs/events.md) | Only once HOT has activated. Follow the pull request guide at the bottom of the page. |
 | Share country experience | [`docs/countries.md`](docs/countries.md) | Who publishes imagery, under which license, who to contact. |
 | Add an organization | [`docs/organizations.md`](docs/organizations.md) | What they do and *how to plug in during a response*. |
 | Add an offline tool or kit | [`docs/offline.md`](docs/offline.md) | Say what hardware it needs and whether it worked for you in the field. |
@@ -70,12 +70,14 @@ Check that it builds without warnings, the same way CI does:
 docs/                 Site content, one Markdown file per page
 docs/assets/hot.css   Colors and fonts from the HOT design system (hotosm/ui)
 docs/assets/fonts/    Archivo and Barlow, OFL-licensed, served locally for offline use
-overrides/main.html   Disclaimer banner and notice shown on every page
+overrides/main.html   Disclaimer banner, end-of-page notice, GitHub rate-limit warning
 mkdocs.yml            Site settings and navigation (add new pages to `nav`)
 .github/workflows/    Builds the site, deploys to GitHub Pages, uploads an offline copy
 ```
 
-Every push to `main` rebuilds and deploys the site. Each run also uploads the whole site as a `site` artifact under [Actions](https://github.com/yercizenler/redbook-imagery/actions): unzip it and open `index.html` to use it without internet.
+GitHub allows 60 anonymous API requests per hour per network, and the theme uses them to show repository details. When a reader's network runs out, a warning appears under the page title pointing them to the repository. The check itself doesn't count against the limit, and it is skipped in the offline copy.
+
+Every push to `main` rebuilds and deploys the site. Each run also uploads the whole site as a `site` artifact under [Actions](https://github.com/yercizenler/redbook-imagery/actions): unzip it and open `index.html` to use it without internet. Downloading needs a GitHub login, and artifacts expire after 90 days.
 
 ### Adding a new page
 

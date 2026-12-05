@@ -4,10 +4,10 @@ Open projects worth knowing, using and contributing to.
 
 ## Imagery and mapping
 
-- **[OpenAerialMap](https://openaerialmap.org)** — open imagery catalog, being rebuilt on STAC.
+- **[OpenAerialMap](https://imagery.hotosm.org)** (HOT) — open imagery catalog on STAC, with a global tile layer for OSM editors and an offline packager.
 - **[fAIr](https://fair.hotosm.org)** (HOT) — AI that suggests buildings and roads from OAM imagery; predictions validated by humans in [MapSwipe](https://mapswipe.org).
 - **[Drone Tasking Manager](https://drone.hotosm.org)** (HOT) — flight plans so local communities can capture their own imagery.
-- **[Tasking Manager](https://tasks.hotosm.org)** and **[Field Tasking Manager](https://fmtm.hotosm.org)** (HOT) — remote and field mapping coordination.
+- **[Tasking Manager](https://tasks.hotosm.org)** and **[Field Tasking Manager](https://field.hotosm.org)** (HOT) — remote and field mapping coordination.
 - **[GeoLibre](https://geolibre.app/)** — browses Vantor open data.
 - **[maxar-oam](https://github.com/yercizenler/maxar-oam)** (Yer Çizenler) — scripts to download, mosaic and prepare Maxar/Vantor scenes for OAM.
 

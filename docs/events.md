@@ -50,13 +50,15 @@ More ways to get involved: [Collaborate with HOT](collaborate.md).
 Something has happened and there's no activation yet? Don't start your own mapping project. Tell HOT:
 
 - email `activation@hotosm.org`, or
-- post in `#disaster-mapping` on the [HOT Slack](https://slack.hotosm.org/).
+- post in `#disaster-mapping` on the [HOT Slack](https://slack.hotosm.org/) (free sign-up).
+
+Email from outside HOT is moderated by volunteers, so Slack is usually faster when it's urgent.
 
 HOT's [Activation Working Group](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Working_groups/Activation) decides whether open mapping can help.
 
 ## Add or update an event (pull request guide)
 
-This page changes only through pull requests on [GitHub](https://github.com/yercizenler/redbook-imagery). A bot checks HOT's sources every day, opens pull requests and merges them once the automated tests pass. People are just as welcome, and usually faster.
+This page changes only through pull requests on [GitHub](https://github.com/yercizenler/redbook-imagery). Anyone can open one; a maintainer checks it against HOT's sources before merging.
 
 ### 1. Check that it qualifies
 
@@ -94,8 +96,8 @@ A maintainer checks it against HOT's sources and merges it. Thank you!
 
 - **Vantor Open Data:** [event catalog (JSON)](https://maxar-opendata.s3.amazonaws.com/events/catalog.json)
 - **Planet:** [source.coop/planet/disasterdata](https://source.coop/planet/disasterdata)
-- **OpenAerialMap:** [latest uploads](https://map.openaerialmap.org/)
+- **OpenAerialMap:** [browse imagery](https://imagery.hotosm.org/browse) (also indexes Vantor, Maxar, Planet and NOAA releases)
 - **Umbra / Capella:** their AWS open data buckets
-- **International Charter:** [activations](https://disasterscharter.org/web/guest/activations/charter-activations)
+- **International Charter:** [activations](https://disasterscharter.org/web/guest/charter-activations)
 - **Copernicus EMS:** [rapid mapping activations](https://mapping.emergency.copernicus.eu/activations/)
 - **HDX / ReliefWeb:** dataset and map pages per crisis

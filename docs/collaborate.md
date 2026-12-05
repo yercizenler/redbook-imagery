@@ -39,7 +39,7 @@ The [OSM Wiki](https://wiki.openstreetmap.org/) is the shared memory of humanita
 
 - **One wiki page per response.** Each activation is documented on its own page, created from the [activation wiki template](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Working_groups/Activation/Template): coordinators, partners, imagery, Tasking Manager projects and data outputs.
 - **Listed under Organised Editing.** HOT's responses are listed at [Organised Editing/Activities/Humanitarian OpenStreetMap Team](https://wiki.openstreetmap.org/wiki/Organised_Editing/Activities/Humanitarian_OpenStreetMap_Team), as required by the OSM Foundation's [Organised Editing Guidelines](https://osmfoundation.org/wiki/Organised_Editing_Guidelines).
-- **Unique hashtags.** Every project has a hashtag (e.g. `#hotosm-project-12345`) that goes into changeset comments, so edits can be tracked and reviewed.
+- **Unique hashtags.** Every project has a hashtag (e.g. `#hotosm-project-12345`) that goes into changeset comments (the note you add when you save your edits), so edits can be tracked and reviewed.
 - **Everything else:** [Humanitarian OSM Team](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team) main page, [working groups](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Working_groups), [humanitarian tagging templates](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Templates), and the [Humanitarian OSM category](https://wiki.openstreetmap.org/wiki/Category:Humanitarian_OSM).
 
 Before you start anything, search the wiki for an existing page about your crisis.
@@ -70,7 +70,7 @@ These come from HOT's and the OSM Foundation's own guidelines. Read the original
 Have imagery from a drone, a provider or a government? This is where Redbook can help:
 
 1. Check its license (see [Licensing decoder](licensing.md)), or ask the owner to sign the OSMF [imagery waiver template](https://osmfoundation.org/wiki/Licence/Waiver_and_Permission_Templates/Template_text_for_aerial_imagery_waivers).
-2. Upload it to [OpenAerialMap](https://openaerialmap.org/).
+2. Upload it to [OpenAerialMap](https://upload.imagery.hotosm.org/) (free sign-in). If you already host it as Cloud Optimized GeoTIFFs, you can [register your catalog](https://imagery.hotosm.org/contribute) instead.
 3. Tell HOT in Slack or on the mailing list, so it can be used in Tasking Manager projects.
 
 !!! note "Channels change"

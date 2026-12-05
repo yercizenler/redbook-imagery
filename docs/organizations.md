@@ -9,7 +9,7 @@ The organizations below already coordinate imagery, mapping and data during cris
 | [OCHA Centre for Humanitarian Data / HDX](https://data.humdata.org) | Open humanitarian data platform and API ([HAPI](https://data.humdata.org/hapi)) | Search by country, publish your datasets as an organization |
 | [ReliefWeb](https://reliefweb.int/) (OCHA) | Reports and maps from all responders | Follow the disaster page; maps from MapAction, UNOSAT, CEMS land here |
 | [GDACS](https://www.gdacs.org/) | Global disaster alerts and coordination platform | Alerts, virtual OSOCC for registered responders |
-| [MapAction](https://mapaction.org/) | Deploys GIS volunteers to emergencies since 2002 | Their maps on ReliefWeb; volunteering |
+| [MapAction](https://mapaction.org/) | Deploys GIS volunteers to emergencies (first mission 2003) | Their maps on ReliefWeb; volunteering |
 | [UNOSAT](https://unitar.org/sustainable-development-goals/satellite-analysis-and-applied-research) | UN satellite analysis, damage assessments | Products on HDX; activation via UN agencies |
 | [Copernicus EMS](https://mapping.emergency.copernicus.eu/) | EU rapid mapping | Activation via authorized users; maps are public |
 | [International Charter](https://disasterscharter.org) | Space agencies pooling satellite tasking | Activation via authorized users |
