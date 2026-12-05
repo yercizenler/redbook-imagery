@@ -6,13 +6,14 @@ In a large disaster the internet often goes down exactly when you need it. Onlin
 
 | Need | Tool | Notes |
 |---|---|---|
-| Basemap on laptop / server | [Protomaps](https://protomaps.com/) `.pmtiles` extract | One file, no tile server needed. Check commercial-use terms. |
-| Navigation on phone | [CoMaps](https://www.comaps.app/), [Organic Maps](https://organicmaps.app/), [OsmAnd](https://osmand.net/) | Download regions in advance. CoMaps guided responders offline in Venezuela 2026. |
-| GIS in the field | [QGIS](https://qgis.org/) + [QField](https://qfield.org/) | Copy imagery GeoTIFFs and OSM extracts to the device. |
+| Basemap on laptop / server | [Protomaps](https://protomaps.com/) `.pmtiles` extract | One file, no tile server needed. Map data is OpenStreetMap: credit it (ODbL). |
+| Navigation on phone | [CoMaps](https://www.comaps.app/), [Organic Maps](https://organicmaps.app/), [OsmAnd](https://osmand.net/) | Download regions in advance. CoMaps [guided rescuers offline](https://www.comaps.app/media-coverage/2026-08-26/hotosm-comaps-venezuela/) in Venezuela in 2026. |
+| GIS in the field | [QGIS](https://qgis.org/) + [QField](https://qfield.org/) | Copy imagery files (GeoTIFF) and OSM extracts to the device. |
 | Data collection | [ODK](https://getodk.org/), [KoboToolbox](https://www.kobotoolbox.org/) | Collect offline, sync later. HOT's Field TM builds on ODK. |
+| Imagery for your area | [OpenAerialMap PMTiles Packager](https://packager.imagery.hotosm.org/) | Packs open imagery into one PMTiles or MBTiles file for QGIS, QField or phones. |
 | OSM data extracts | [Geofabrik](https://download.geofabrik.de/), [HOT Export Tool](https://export.hotosm.org/) | Shapefile / GeoPackage per area. |
 | Offline references | [Kiwix](https://kiwix.org/) ZIM files | Wikipedia, WikiMed, WikiHow, iFixit. |
-| This guide | Download this site | Opens from `index.html` with no internet. |
+| This guide | [Download this site](contribute.md#take-it-offline) | Opens from `index.html` with no internet. |
 
 ## Ready-made offline kits
 
