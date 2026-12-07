@@ -33,6 +33,9 @@
 
 التفاصيل: [بروتوكولات التفعيل في HOT](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Activation_Protocols) و[قائمة التحقق للاستجابة للكوارث](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
 
+!!! note "MapRoulette للمخططين ذوي الخبرة"
+    تستخدم بعض الاستجابات أيضاً [MapRoulette](https://maproulette.org) لإجراء تصحيحات صغيرة ومركّزة كثيرة، مثل دمج بيانات المباني المتضررة مع OSM كما في تركيا عام 2023. [اطّلع على كيفية استخدامه](projects.md#maproulette-in-disaster-response).
+
 ## 3. كيف يجمع ويكي OSM كل شيء
 
 [ويكي OSM](https://wiki.openstreetmap.org/) هو الذاكرة المشتركة لرسم الخرائط الإنساني:

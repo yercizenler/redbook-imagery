@@ -25,7 +25,7 @@ Very high-resolution (<1 m) aerial and satellite imagery is crucial before and a
 
 ## Why this exists
 
-Imagery providers, humanitarian organizations and volunteer mappers already do remarkable work, but the knowledge of *where the pixels are and what you may do with them* is scattered. Funding cuts in 2025–2026 have shrunk many of the teams that used to hold that knowledge. Redbook is a small, open, forkable reference that helps the existing ecosystem get used, not a new platform.
+Imagery providers, humanitarian organizations and volunteer mappers already do remarkable work, but the knowledge of *where the pixels are and what you may do with them* is scattered. Redbook is a small, open, forkable reference that helps the existing ecosystem get used, not a new platform.
 
 This site is built to work offline: [download it](contribute.md#take-it-offline), put it on a USB stick or an offline server, and open `index.html`.
 

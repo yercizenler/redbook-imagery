@@ -24,7 +24,7 @@ Picha za angani na za satelaiti zenye ubora wa juu sana (chini ya mita 1) ni muh
 
 ## Kwa nini mwongozo huu upo
 
-Watoaji wa picha, mashirika ya kibinadamu na wachoraji ramani wa kujitolea tayari wanafanya kazi nzuri sana, lakini maarifa kuhusu *picha ziko wapi na unaruhusiwa kufanya nini nazo* yametawanyika. Kupunguzwa kwa ufadhili mwaka 2025–2026 kulipunguza timu nyingi zilizokuwa na maarifa hayo. Redbook ni marejeo madogo, huria na yanayoweza kunakiliwa yanayosaidia mfumo uliopo kutumika; si jukwaa jipya.
+Watoaji wa picha, mashirika ya kibinadamu na wachoraji ramani wa kujitolea tayari wanafanya kazi nzuri sana, lakini maarifa kuhusu *picha ziko wapi na unaruhusiwa kufanya nini nazo* yametawanyika. Redbook ni marejeo madogo, huria na yanayoweza kunakiliwa yanayosaidia mfumo uliopo kutumika; si jukwaa jipya.
 
 Tovuti hii imeundwa kufanya kazi bila mtandao: ipakue, iweke kwenye USB au seva isiyo na mtandao, kisha fungua `index.html`.
 

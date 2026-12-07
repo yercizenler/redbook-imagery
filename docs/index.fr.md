@@ -24,7 +24,7 @@ L'imagerie aérienne et satellitaire à très haute résolution (<1 m) est cruci
 
 ## Pourquoi ce guide existe
 
-Les fournisseurs d'images, les organisations humanitaires et les cartographes bénévoles font déjà un travail remarquable, mais la connaissance de *où sont les pixels et ce que vous avez le droit d'en faire* est dispersée. Les coupes budgétaires de 2025–2026 ont réduit beaucoup des équipes qui détenaient ce savoir. Redbook est une référence petite, ouverte et réutilisable qui aide l'écosystème existant à être utilisé ; ce n'est pas une nouvelle plateforme.
+Les fournisseurs d'images, les organisations humanitaires et les cartographes bénévoles font déjà un travail remarquable, mais la connaissance de *où sont les pixels et ce que vous avez le droit d'en faire* est dispersée. Redbook est une référence petite, ouverte et réutilisable qui aide l'écosystème existant à être utilisé ; ce n'est pas une nouvelle plateforme.
 
 Ce site est conçu pour fonctionner hors ligne : téléchargez-le, mettez-le sur une clé USB ou un serveur hors ligne, et ouvrez `index.html`.
 

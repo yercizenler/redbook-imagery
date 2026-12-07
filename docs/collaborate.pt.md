@@ -33,6 +33,9 @@ A HOT gere respostas a desastres como **ativações**, coordenadas pelo [Grupo d
 
 Detalhes: [Protocolos de ativação da HOT](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Activation_Protocols) e a [Lista de verificação de resposta a desastres](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
 
+!!! note "MapRoulette, para mapeadores experientes"
+    Algumas respostas também usam o [MapRoulette](https://maproulette.org) para muitas correções pequenas e focadas, como juntar dados de edifícios danificados ao OSM, como na Türkiye em 2023. [Veja como tem sido usado](projects.md#maproulette-in-disaster-response).
+
 ## 3. Como a wiki do OSM mantém tudo ligado
 
 A [wiki do OSM](https://wiki.openstreetmap.org/) é a memória partilhada do mapeamento humanitário:

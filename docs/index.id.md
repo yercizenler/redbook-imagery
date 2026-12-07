@@ -24,7 +24,7 @@ Citra udara dan satelit beresolusi sangat tinggi (<1 m) sangat penting sebelum d
 
 ## Mengapa panduan ini ada
 
-Penyedia citra, organisasi kemanusiaan, dan pemeta sukarelawan sudah melakukan pekerjaan luar biasa, tetapi pengetahuan tentang *di mana pikselnya berada dan apa yang boleh Anda lakukan dengannya* tersebar. Pemotongan dana pada 2025–2026 telah memperkecil banyak tim yang dulu memegang pengetahuan ini. Redbook adalah referensi kecil, terbuka, dan dapat disalin ulang yang membantu ekosistem yang ada dimanfaatkan; bukan platform baru.
+Penyedia citra, organisasi kemanusiaan, dan pemeta sukarelawan sudah melakukan pekerjaan luar biasa, tetapi pengetahuan tentang *di mana pikselnya berada dan apa yang boleh Anda lakukan dengannya* tersebar. Redbook adalah referensi kecil, terbuka, dan dapat disalin ulang yang membantu ekosistem yang ada dimanfaatkan; bukan platform baru.
 
 Situs ini dibuat agar bisa bekerja secara luring: unduh, simpan di USB atau server luring, lalu buka `index.html`.
 
