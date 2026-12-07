@@ -33,6 +33,9 @@ HOT huendesha mwitikio wa majanga kama **uanzishaji (activations)**, unaoratibiw
 
 Maelezo zaidi: [Itifaki za Uanzishaji za HOT](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Activation_Protocols) na [Orodha ya Hatua za Kukabiliana na Janga](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
 
+!!! note "MapRoulette, kwa wachoraji ramani wenye uzoefu"
+    Baadhi ya majibu pia hutumia [MapRoulette](https://maproulette.org) kwa marekebisho mengi madogo yanayolenga jambo moja, kama kuunganisha data ya majengo yaliyoharibika na OSM, kama ilivyofanyika Türkiye mwaka 2023. [Ona jinsi ilivyotumika](projects.md#maproulette-in-disaster-response).
+
 ## 3. Jinsi Wiki ya OSM inavyounganisha kila kitu
 
 [Wiki ya OSM](https://wiki.openstreetmap.org/) ni kumbukumbu ya pamoja ya uchoraji ramani wa kibinadamu:

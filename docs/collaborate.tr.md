@@ -33,6 +33,9 @@ HOT afet müdahalelerini **aktivasyonlar** olarak yürütür; bunları [Aktivasy
 
 Ayrıntılar: [HOT Aktivasyon Protokolleri](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Activation_Protocols) ve [Afet Müdahale Kontrol Listesi](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
 
+!!! note "Deneyimli haritacılar için MapRoulette"
+    Bazı müdahalelerde çok sayıda küçük ve odaklı düzeltme için [MapRoulette](https://maproulette.org) da kullanılır; örneğin 2023 Türkiye depremlerinde hasarlı bina verisinin OSM ile birleştirilmesi. [Nasıl kullanıldığını görün](projects.md#maproulette-in-disaster-response).
+
 ## 3. OSM Wiki her şeyi nasıl bir arada tutar
 
 [OSM Wiki](https://wiki.openstreetmap.org/), insani haritacılığın ortak hafızasıdır:

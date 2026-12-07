@@ -33,6 +33,9 @@ HOT দুর্যোগে সাড়াদান পরিচালনা �
 
 বিস্তারিত: [HOT অ্যাক্টিভেশন প্রোটোকল](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Activation_Protocols) এবং [দুর্যোগ সাড়াদান চেকলিস্ট](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist)।
 
+!!! note "অভিজ্ঞ মানচিত্রকারদের জন্য MapRoulette"
+    কিছু সাড়াদান কার্যক্রমে অনেকগুলো ছোট, নির্দিষ্ট সংশোধনের জন্য [MapRoulette](https://maproulette.org)-ও ব্যবহার হয়, যেমন ২০২৩ সালে তুরস্কে ক্ষতিগ্রস্ত ভবনের তথ্য OSM-এর সাথে মেলানো। [এটি কীভাবে ব্যবহৃত হয়েছে দেখুন](projects.md#maproulette-in-disaster-response).
+
 ## ৩. OSM উইকি কীভাবে সবকিছু একসাথে রাখে
 
 [OSM উইকি](https://wiki.openstreetmap.org/) হলো মানবিক মানচিত্রায়নের যৌথ স্মৃতি:

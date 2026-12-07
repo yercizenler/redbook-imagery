@@ -33,6 +33,9 @@ HOT menjalankan respons bencana sebagai **aktivasi**, yang dikoordinasikan oleh 
 
 Rincian: [Protokol Aktivasi HOT](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Activation_Protocols) dan [Daftar Periksa Tanggap Bencana](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
 
+!!! note "MapRoulette, untuk pemeta berpengalaman"
+    Beberapa respons juga memakai [MapRoulette](https://maproulette.org) untuk banyak perbaikan kecil yang terfokus, misalnya menggabungkan data bangunan rusak dengan OSM, seperti di Türkiye pada 2023. [Lihat cara penggunaannya](projects.md#maproulette-in-disaster-response).
+
 ## 3. Bagaimana Wiki OSM menyatukan semuanya
 
 [Wiki OSM](https://wiki.openstreetmap.org/) adalah ingatan bersama pemetaan kemanusiaan:
