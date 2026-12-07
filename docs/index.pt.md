@@ -24,7 +24,7 @@ As imagens aéreas e de satélite de muito alta resolução (<1 m) são cruciais
 
 ## Porque existe este guia
 
-Os fornecedores de imagens, as organizações humanitárias e os mapeadores voluntários já fazem um trabalho notável, mas o conhecimento sobre *onde estão os píxeis e o que pode fazer com eles* está disperso. Os cortes de financiamento de 2025–2026 reduziram muitas das equipas que detinham esse conhecimento. O Redbook é uma referência pequena, aberta e reutilizável que ajuda a aproveitar o ecossistema existente; não é uma nova plataforma.
+Os fornecedores de imagens, as organizações humanitárias e os mapeadores voluntários já fazem um trabalho notável, mas o conhecimento sobre *onde estão os píxeis e o que pode fazer com eles* está disperso. O Redbook é uma referência pequena, aberta e reutilizável que ajuda a aproveitar o ecossistema existente; não é uma nova plataforma.
 
 Este site foi feito para funcionar offline: descarregue-o, coloque-o numa pen USB ou num servidor offline e abra `index.html`.
 

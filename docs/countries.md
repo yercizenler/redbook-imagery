@@ -11,7 +11,6 @@ When a disaster hits, the first hours decide a lot. Yet the knowledge that matte
 - **They are overwhelmed.** During a crisis, public agencies are busy with rescue and relief, and the same disaster may hit them too. Sharing data with volunteers is rarely their first job.
 - **Many have no open data policy.** Imagery may exist but be classified, sold, or locked in a ministry. Some countries publish nothing at all.
 - **Rules differ across borders.** Floods, earthquakes and displaced people don't stop at borders, but licenses, mapping laws and contacts change at every one.
-- **Capacity is shrinking.** Funding cuts in 2025–2026 reduced GIS teams at aid organizations and agencies that used to fill these gaps.
 
 **Communities fill the gap.** Local mappers, universities and NGOs know the terrain, the language and the people. When they share what they know, responders don't start from zero, and communities can guide themselves even when official help is slow or absent. That is how [HOT](collaborate.md) and its local communities work, and it's why this page exists.
 

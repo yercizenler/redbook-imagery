@@ -24,7 +24,7 @@
 
 ## Bu rehber neden var
 
-Görüntü sağlayıcıları, insani yardım kuruluşları ve gönüllü haritacılar zaten olağanüstü işler yapıyor; ancak *piksellerin nerede olduğu ve onlarla ne yapabileceğiniz* bilgisi dağınık. 2025–2026'daki fon kesintileri bu bilgiyi taşıyan ekiplerin birçoğunu küçülttü. Redbook, mevcut ekosistemin kullanılmasına yardım eden küçük, açık ve çatallanabilir bir başvuru kaynağıdır; yeni bir platform değildir.
+Görüntü sağlayıcıları, insani yardım kuruluşları ve gönüllü haritacılar zaten olağanüstü işler yapıyor; ancak *piksellerin nerede olduğu ve onlarla ne yapabileceğiniz* bilgisi dağınık. Redbook, mevcut ekosistemin kullanılmasına yardım eden küçük, açık ve çatallanabilir bir başvuru kaynağıdır; yeni bir platform değildir.
 
 Bu site çevrimdışı çalışacak şekilde hazırlanmıştır: indirin, bir USB belleğe veya çevrimdışı bir sunucuya koyun ve `index.html` dosyasını açın.
 
