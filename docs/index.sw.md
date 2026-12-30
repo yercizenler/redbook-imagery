@@ -5,7 +5,7 @@
 Picha za angani na za satelaiti zenye ubora wa juu sana (chini ya mita 1) ni muhimu sana kabla na baada ya majanga. Hata hivyo, leseni zake mara nyingi huzifanya zisitumike kisheria kwa malengo mengi. Mwongozo huu ni kwa wataalamu wa GIS, mashirika ya kukabiliana na majanga na watu binafsi wanaohitaji picha wanazoruhusiwa kutumia, hasa kwa kuchora ramani kwenye [OpenStreetMap](https://www.openstreetmap.org).
 
 !!! warning "Huu si ushauri wa kisheria, na haufungi kisheria"
-    Kila matumizi ni hali tofauti ya kifikra, kisiasa na kiuchumi. Hakuna chochote hapa kinachofunga kisheria, na hakuna uhakika kwamba mwongozo huu unafaa kwa hali yako. Daima thibitisha leseni na mtoaji wa data. Na tafadhali usimshtaki Batu. Soma [kanusho kamili](disclaimer.md).
+    Kila matumizi ni hali tofauti ya kifikra, kisiasa na kiuchumi. Hakuna chochote hapa kinachofunga kisheria, na hakuna uhakika kwamba mwongozo huu unafaa kwa hali yako. Daima thibitisha leseni na mtoaji wa data. Soma [kanusho kamili](disclaimer.md).
 
 !!! tip "Unataka kusaidia kuchora ramani wakati wa janga? Jiunge na HOT."
     [Timu ya Kibinadamu ya OpenStreetMap (HOT)](https://www.hotosm.org/) huratibu uchoraji ramani wakati wa majanga. Jiunge na njia zao za mawasiliano na miradi yao badala ya kuanzisha yako mwenyewe: tazama [Shirikiana na HOT](collaborate.md).
@@ -16,7 +16,7 @@ Picha za angani na za satelaiti zenye ubora wa juu sana (chini ya mita 1) ni muh
 |---|---|
 | Kupata picha za eneo lililokumbwa na janga | [Pata picha](imagery.md) |
 | Kujua kama naweza kuzichora kwenye OSM au kuzitumia kwenye ripoti | [Mwongozo wa leseni](licensing.md) |
-| Kusaidia kuchora ramani ya janga, kwa njia sahihi | [Shirikiana na HOT](collaborate.md) |
+| Kusaidia kuchora ramani ya janga kwa njia yenye ufanisi | [Shirikiana na HOT](collaborate.md) |
 | Kujua nani mwingine anashughulikia | [Nani anafanya nini](organizations.md) |
 | Kuona matukio yenye picha huria kwa sasa | [Matukio ya sasa](events.md) |
 | Kujiandaa kufanya kazi bila mtandao: ramani, marejeo, AI ya ndani | [Kufanya kazi bila mtandao](offline.md) |

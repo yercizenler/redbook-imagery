@@ -7,8 +7,6 @@
 
 Somos mapeadores, no abogados. Si lees este sitio, trazas un edificio, ganas un premio, pierdes un juicio o fundas por accidente una empresa de satélites: eso es cosa tuya.
 
-**Por favor, no demandes a Batu.** Ni por lo que hagas con esta información, ni por lo que obtengas de ella, ni por lo que no obtengas. Batu tiene mapas que dibujar. Lo mismo vale para todo el equipo de Yer Çizenler y cada colaborador.
-
 La versión seria viene a continuación. Dice lo mismo con más palabras.
 
 ## Qué significa esto para ti

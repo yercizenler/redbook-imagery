@@ -1,6 +1,6 @@
 # Berkolaborasi dengan HOT
 
-**Jika Anda ingin membantu pemetaan saat krisis, mulailah dengan bergabung bersama [Tim Kemanusiaan OpenStreetMap (HOT)](https://www.hotosm.org/), bukan dengan memulai sesuatu yang baru.** HOT telah mengoordinasikan respons OpenStreetMap sejak gempa Haiti 2010. Panduan, kanal, dan alat pembagian tugas mereka ada agar ribuan sukarelawan dapat bekerja sama tanpa menduplikasi pekerjaan dan tanpa merugikan orang-orang yang ingin mereka bantu.
+**Jika Anda ingin membantu pemetaan saat krisis, kami menganjurkan Anda untuk berkoordinasi dengan [Tim Kemanusiaan OpenStreetMap (HOT)](https://www.hotosm.org/).** HOT telah mengoordinasikan respons OpenStreetMap sejak gempa Haiti 2010. Panduan, kanal, dan alat pembagian tugas mereka ada agar ribuan sukarelawan dapat bekerja sama tanpa menduplikasi pekerjaan dan tanpa merugikan orang-orang yang ingin mereka bantu.
 
 Halaman ini mengarahkan Anda ke panduan HOT sendiri. Jika ragu, ikuti panduan mereka, bukan panduan kami.
 
@@ -31,7 +31,7 @@ HOT menjalankan respons bencana sebagai **aktivasi**, yang dikoordinasikan oleh 
 6. **Data dibagikan** kepada para responden, misalnya melalui [HOT Export Tool](https://export.hotosm.org/) dan [HDX](https://data.humdata.org/organization/hot).
 7. **Aktivasi ditutup** dan pelajaran dicatat.
 
-Rincian: [Protokol Aktivasi HOT](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Activation_Protocols) dan [Daftar Periksa Tanggap Bencana](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
+Lihat: [Daftar Periksa Tanggap Bencana](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
 
 !!! note "MapRoulette, untuk pemeta berpengalaman"
     Beberapa respons juga memakai [MapRoulette](https://maproulette.org) untuk banyak perbaikan kecil yang terfokus, misalnya menggabungkan data bangunan rusak dengan OSM, seperti di Türkiye pada 2023. [Lihat cara penggunaannya](projects.md#maproulette-in-disaster-response).

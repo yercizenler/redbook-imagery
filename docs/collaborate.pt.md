@@ -1,6 +1,6 @@
 # Colaborar com a HOT
 
-**Se quer ajudar a mapear durante uma crise, comece por se juntar à [Equipa Humanitária do OpenStreetMap (HOT)](https://www.hotosm.org/), e não por iniciar algo novo.** A HOT coordena respostas do OpenStreetMap desde o sismo do Haiti em 2010. Os seus guias, canais e ferramentas de distribuição de tarefas existem para que milhares de voluntários possam trabalhar juntos sem duplicar esforços nem prejudicar as pessoas que querem ajudar.
+**Se quer ajudar a mapear durante uma crise, encorajamo-lo a coordenar-se com a [Equipa Humanitária do OpenStreetMap (HOT)](https://www.hotosm.org/).** A HOT coordena respostas do OpenStreetMap desde o sismo do Haiti em 2010. Os seus guias, canais e ferramentas de distribuição de tarefas existem para que milhares de voluntários possam trabalhar juntos sem duplicar esforços nem prejudicar as pessoas que querem ajudar.
 
 Esta página encaminha-o para os guias da HOT. Em caso de dúvida, siga os deles, não os nossos.
 
@@ -31,7 +31,7 @@ A HOT gere respostas a desastres como **ativações**, coordenadas pelo [Grupo d
 6. **Os dados são partilhados** com quem responde, por exemplo através do [HOT Export Tool](https://export.hotosm.org/) e do [HDX](https://data.humdata.org/organization/hot).
 7. **A ativação é encerrada** e as lições são registadas.
 
-Detalhes: [Protocolos de ativação da HOT](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Activation_Protocols) e a [Lista de verificação de resposta a desastres](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
+Consulte: [Lista de verificação de resposta a desastres](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
 
 !!! note "MapRoulette, para mapeadores experientes"
     Algumas respostas também usam o [MapRoulette](https://maproulette.org) para muitas correções pequenas e focadas, como juntar dados de edifícios danificados ao OSM, como na Türkiye em 2023. [Veja como tem sido usado](projects.md#maproulette-in-disaster-response).

@@ -7,8 +7,6 @@
 
 Nous sommes des cartographes, pas des avocats. Si vous lisez ce site, tracez un bâtiment, gagnez un prix, perdez un procès ou fondez par accident une entreprise de satellites : c'est votre affaire.
 
-**Merci de ne pas poursuivre Batu.** Ni pour ce que vous faites de ces informations, ni pour ce que vous en tirez, ni pour ce que vous n'en tirez pas. Batu a des cartes à dessiner. Il en va de même pour toute l'équipe de Yer Çizenler et pour chaque contributeur.
-
 La version sérieuse suit. Elle dit la même chose avec plus de mots.
 
 ## Ce que cela signifie pour vous

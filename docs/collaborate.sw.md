@@ -1,6 +1,6 @@
 # Shirikiana na HOT
 
-**Ukitaka kusaidia kuchora ramani wakati wa janga, anza kwa kujiunga na [Timu ya Kibinadamu ya OpenStreetMap (HOT)](https://www.hotosm.org/), si kwa kuanzisha kitu kipya.** HOT imeratibu juhudi za OpenStreetMap tangu tetemeko la ardhi la Haiti mwaka 2010. Miongozo yao, njia zao za mawasiliano na zana zao za kugawa kazi zipo ili maelfu ya watu wa kujitolea wafanye kazi pamoja bila kurudia kazi na bila kuwadhuru watu wanaotaka kuwasaidia.
+**Ukitaka kusaidia kuchora ramani wakati wa janga, tunakuhimiza uratibu na [Timu ya Kibinadamu ya OpenStreetMap (HOT)](https://www.hotosm.org/).** HOT imeratibu juhudi za OpenStreetMap tangu tetemeko la ardhi la Haiti mwaka 2010. Miongozo yao, njia zao za mawasiliano na zana zao za kugawa kazi zipo ili maelfu ya watu wa kujitolea wafanye kazi pamoja bila kurudia kazi na bila kuwadhuru watu wanaotaka kuwasaidia.
 
 Ukurasa huu unakuelekeza kwenye miongozo ya HOT yenyewe. Ukiwa na shaka, fuata yao, si yetu.
 
@@ -31,7 +31,7 @@ HOT huendesha mwitikio wa majanga kama **uanzishaji (activations)**, unaoratibiw
 6. **Data inashirikiwa** na wanaoshughulikia janga, kwa mfano kupitia [HOT Export Tool](https://export.hotosm.org/) na [HDX](https://data.humdata.org/organization/hot).
 7. **Uanzishaji unafungwa** na mafunzo yanarekodiwa.
 
-Maelezo zaidi: [Itifaki za Uanzishaji za HOT](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Activation_Protocols) na [Orodha ya Hatua za Kukabiliana na Janga](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
+Tazama: [Orodha ya Hatua za Kukabiliana na Janga](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
 
 !!! note "MapRoulette, kwa wachoraji ramani wenye uzoefu"
     Baadhi ya majibu pia hutumia [MapRoulette](https://maproulette.org) kwa marekebisho mengi madogo yanayolenga jambo moja, kama kuunganisha data ya majengo yaliyoharibika na OSM, kama ilivyofanyika Türkiye mwaka 2023. [Ona jinsi ilivyotumika](projects.md#maproulette-in-disaster-response).

@@ -1,6 +1,6 @@
 # التعاون مع HOT
 
-**إذا أردت المساعدة في رسم الخرائط أثناء أزمة، فابدأ بالانضمام إلى [الفريق الإنساني لـ OpenStreetMap (HOT)](https://www.hotosm.org/)، لا ببدء شيء جديد.** ينسّق HOT استجابات OpenStreetMap منذ زلزال هايتي عام 2010. توجد أدلته وقنواته وأدوات توزيع المهام لديه كي يتمكن آلاف المتطوعين من العمل معاً دون تكرار الجهد ودون إيذاء الناس الذين يريدون مساعدتهم.
+**إذا أردت المساعدة في رسم الخرائط أثناء أزمة، فنحن نشجعك على التنسيق مع [الفريق الإنساني لـ OpenStreetMap (HOT)](https://www.hotosm.org/).** ينسّق HOT استجابات OpenStreetMap منذ زلزال هايتي عام 2010. توجد أدلته وقنواته وأدوات توزيع المهام لديه كي يتمكن آلاف المتطوعين من العمل معاً دون تكرار الجهد ودون إيذاء الناس الذين يريدون مساعدتهم.
 
 ترشدك هذه الصفحة إلى أدلة HOT نفسها. عند الشك، اتبع أدلتهم لا أدلتنا.
 
@@ -31,7 +31,7 @@
 6. **تُشارك البيانات** مع المستجيبين، مثلاً عبر [HOT Export Tool](https://export.hotosm.org/) و[HDX](https://data.humdata.org/organization/hot).
 7. **يُغلق التفعيل** وتُسجَّل الدروس المستفادة.
 
-التفاصيل: [بروتوكولات التفعيل في HOT](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Activation_Protocols) و[قائمة التحقق للاستجابة للكوارث](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
+اطّلع على: [قائمة التحقق للاستجابة للكوارث](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
 
 !!! note "MapRoulette للمخططين ذوي الخبرة"
     تستخدم بعض الاستجابات أيضاً [MapRoulette](https://maproulette.org) لإجراء تصحيحات صغيرة ومركّزة كثيرة، مثل دمج بيانات المباني المتضررة مع OSM كما في تركيا عام 2023. [اطّلع على كيفية استخدامه](projects.md#maproulette-in-disaster-response).

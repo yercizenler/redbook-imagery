@@ -1,6 +1,6 @@
 # Collaborer avec HOT
 
-**Si vous voulez aider à cartographier pendant une crise, commencez par rejoindre l'[équipe humanitaire d'OpenStreetMap (HOT)](https://www.hotosm.org/), pas par lancer quelque chose de nouveau.** HOT coordonne les réponses OpenStreetMap depuis le séisme d'Haïti en 2010. Ses guides, ses canaux et ses outils de répartition des tâches existent pour que des milliers de bénévoles puissent travailler ensemble sans dupliquer les efforts ni nuire aux personnes qu'ils veulent aider.
+**Si vous voulez aider à cartographier pendant une crise, nous vous encourageons à vous coordonner avec l'[équipe humanitaire d'OpenStreetMap (HOT)](https://www.hotosm.org/).** HOT coordonne les réponses OpenStreetMap depuis le séisme d'Haïti en 2010. Ses guides, ses canaux et ses outils de répartition des tâches existent pour que des milliers de bénévoles puissent travailler ensemble sans dupliquer les efforts ni nuire aux personnes qu'ils veulent aider.
 
 Cette page vous oriente vers les guides de HOT. En cas de doute, suivez les leurs, pas les nôtres.
 
@@ -31,7 +31,7 @@ HOT mène les réponses aux catastrophes sous forme d'**activations**, coordonn�
 6. **Les données sont partagées** avec les intervenants, par exemple via le [HOT Export Tool](https://export.hotosm.org/) et [HDX](https://data.humdata.org/organization/hot).
 7. **L'activation est clôturée** et les leçons sont consignées.
 
-Détails : [protocoles d'activation de HOT](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Activation_Protocols) et [liste de contrôle de réponse aux catastrophes](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
+À consulter : [liste de contrôle de réponse aux catastrophes](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
 
 !!! note "MapRoulette, pour cartographes expérimentés"
     Certaines réponses utilisent aussi [MapRoulette](https://maproulette.org) pour de nombreuses petites corrections ciblées, par exemple fusionner des données de bâtiments endommagés avec OSM, comme en Türkiye en 2023. [Voir comment il a été utilisé](projects.md#maproulette-in-disaster-response).
