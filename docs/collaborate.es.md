@@ -1,6 +1,6 @@
 # Colaborar con HOT
 
-**Si quieres ayudar a mapear durante una crisis, empieza uniéndote al [Equipo Humanitario de OpenStreetMap (HOT)](https://www.hotosm.org/), no iniciando algo nuevo.** HOT coordina las respuestas de OpenStreetMap desde el terremoto de Haití de 2010. Sus guías, canales y herramientas de asignación de tareas existen para que miles de voluntarios puedan trabajar juntos sin duplicar esfuerzos ni dañar a las personas a las que quieren ayudar.
+**Si quieres ayudar a mapear durante una crisis, te animamos a coordinarte con el [Equipo Humanitario de OpenStreetMap (HOT)](https://www.hotosm.org/).** HOT coordina las respuestas de OpenStreetMap desde el terremoto de Haití de 2010. Sus guías, canales y herramientas de asignación de tareas existen para que miles de voluntarios puedan trabajar juntos sin duplicar esfuerzos ni dañar a las personas a las que quieren ayudar.
 
 Esta página te dirige a las guías de HOT. Si tienes dudas, sigue las suyas, no las nuestras.
 
@@ -31,7 +31,7 @@ HOT gestiona las respuestas a desastres como **activaciones**, coordinadas por e
 6. **Se comparten los datos** con quienes responden, por ejemplo mediante el [HOT Export Tool](https://export.hotosm.org/) y [HDX](https://data.humdata.org/organization/hot).
 7. **Se cierra la activación** y se registran las lecciones aprendidas.
 
-Detalles: [Protocolos de activación de HOT](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Activation_Protocols) y la [Lista de verificación de respuesta a desastres](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
+Consulta: [Lista de verificación de respuesta a desastres](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
 
 !!! note "MapRoulette, para mapeadores con experiencia"
     Algunas respuestas también usan [MapRoulette](https://maproulette.org) para muchas correcciones pequeñas y concretas, como fusionar datos de edificios dañados con OSM, como en Türkiye en 2023. [Mira cómo se ha usado](projects.md#maproulette-in-disaster-response).

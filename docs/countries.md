@@ -38,7 +38,7 @@ Every note you add can save someone hours at the moment it matters most.
 More ways to help: [Contribute & make your own Redbook](contribute.md). Not sure where to start? Ask the [local OSM community](https://community.openstreetmap.org/) or your [HOT Open Mapping Hub](https://www.hotosm.org/hubs/).
 
 !!! warning "Not legal advice"
-    Country notes are personal experience, not legal guidance. Rules change; always check with the data provider. And please don't sue Batu.
+    Country notes are personal experience, not legal guidance. Rules change; always check with the data provider.
 
 ## 🇩🇪 Germany
 

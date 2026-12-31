@@ -90,7 +90,7 @@ This page changes only through pull requests on [GitHub](https://github.com/yerc
 A maintainer checks it against HOT's sources and merges it. Thank you!
 
 !!! warning "Not legal advice"
-    A listing here doesn't mean you may use the imagery for your purpose. Always check the license with the provider. And please don't sue Batu.
+    A listing here doesn't mean you may use the imagery for your purpose. Always check the license with the provider.
 
 ## Where to check for new imagery releases
 

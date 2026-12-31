@@ -7,8 +7,6 @@
 
 Biz haritacıyız, avukat değiliz. Bu siteyi okursanız, bir bina çizerseniz, ödül kazanırsanız, dava kaybederseniz ya da kazara bir uydu şirketi kurarsanız: bu sizin sorumluluğunuzdadır.
 
-**Lütfen Batu'ya dava açmayın.** Bu bilgilerle yaptıklarınız için de, elde ettikleriniz için de, elde edemedikleriniz için de. Batu'nun çizecek haritaları var. Aynısı Yer Çizenler'deki herkes ve tüm katkıda bulunanlar için de geçerli.
-
 Ciddi versiyon aşağıdadır. Aynı şeyi daha çok kelimeyle söyler.
 
 ## Bu sizin için ne anlama gelir

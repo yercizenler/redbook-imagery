@@ -1,6 +1,6 @@
 # HOT ile iş birliği
 
-**Bir krizde haritacılığa yardım etmek istiyorsanız, yeni bir şey başlatarak değil, [Humanitarian OpenStreetMap Team'e (HOT)](https://www.hotosm.org/) katılarak başlayın.** HOT, 2010 Haiti depreminden bu yana OpenStreetMap müdahalelerini koordine ediyor. Rehberleri, kanalları ve görev araçları, binlerce gönüllünün işi tekrarlamadan ve yardım etmek istedikleri insanlara zarar vermeden birlikte çalışabilmesi için var.
+**Bir krizde haritacılığa yardım etmek istiyorsanız, [Humanitarian OpenStreetMap Team (HOT)](https://www.hotosm.org/) ile koordinasyon içinde çalışmanızı öneririz.** HOT, 2010 Haiti depreminden bu yana OpenStreetMap müdahalelerini koordine ediyor. Rehberleri, kanalları ve görev araçları, binlerce gönüllünün işi tekrarlamadan ve yardım etmek istedikleri insanlara zarar vermeden birlikte çalışabilmesi için var.
 
 Bu sayfa sizi HOT'un kendi rehberlerine yönlendirir. Şüphe duyduğunuzda bizimkini değil, onlarınkini izleyin.
 
@@ -31,7 +31,7 @@ HOT afet müdahalelerini **aktivasyonlar** olarak yürütür; bunları [Aktivasy
 6. **Veri paylaşılır**, örneğin [HOT Export Tool](https://export.hotosm.org/) ve [HDX](https://data.humdata.org/organization/hot) üzerinden.
 7. **Aktivasyon kapatılır** ve dersler kaydedilir.
 
-Ayrıntılar: [HOT Aktivasyon Protokolleri](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Team/Activation_Protocols) ve [Afet Müdahale Kontrol Listesi](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
+Göz atın: [Afet Müdahale Kontrol Listesi](https://wiki.openstreetmap.org/wiki/Disaster_Response_Checklist).
 
 !!! note "Deneyimli haritacılar için MapRoulette"
     Bazı müdahalelerde çok sayıda küçük ve odaklı düzeltme için [MapRoulette](https://maproulette.org) da kullanılır; örneğin 2023 Türkiye depremlerinde hasarlı bina verisinin OSM ile birleştirilmesi. [Nasıl kullanıldığını görün](projects.md#maproulette-in-disaster-response).

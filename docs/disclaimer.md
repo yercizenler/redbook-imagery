@@ -7,8 +7,6 @@
 
 We are mappers, not lawyers. If you read this site, trace a building, win an award, lose a court case, or accidentally start a satellite company: that's on you.
 
-**Please do not sue Batu.** Not for what you do with this information, not for what you get out of it, not for what you don't get out of it. Batu has maps to draw. Same goes for everyone else at Yer Çizenler and every contributor.
-
 The serious version follows. It says the same thing with more words.
 
 ## What this means for you

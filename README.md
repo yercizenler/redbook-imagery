@@ -9,7 +9,7 @@ This repository is the source of that site. This README is about **helping build
 > [!CAUTION]
 > **Not legal advice. Not even close.** Nothing in this repository or on the site is legally binding. It is general information compiled by volunteers with maps, not lawyers with invoices, and it may be wrong, incomplete or out of date. Licenses and open data programs change without notice: always verify every license and permission with the data provider, and ask a qualified lawyer for your case.
 >
-> **Please do not sue Batu**, or anyone else at Yer Çizenler or among the contributors, for whatever you do with this information or whatever you get out of it. Full text: [Disclaimer](https://yercizenler.github.io/redbook-imagery/disclaimer.html).
+> Full text: [Disclaimer](https://yercizenler.github.io/redbook-imagery/disclaimer.html).
 
 ## Contributing
 

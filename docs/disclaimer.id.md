@@ -7,8 +7,6 @@
 
 Kami pemeta, bukan pengacara. Jika Anda membaca situs ini, menjiplak sebuah bangunan, memenangkan penghargaan, kalah di pengadilan, atau tanpa sengaja mendirikan perusahaan satelit: itu tanggung jawab Anda.
 
-**Mohon jangan menuntut Batu.** Tidak atas apa yang Anda lakukan dengan informasi ini, tidak atas apa yang Anda peroleh darinya, dan tidak atas apa yang tidak Anda peroleh. Batu punya peta untuk digambar. Hal yang sama berlaku untuk semua orang di Yer Çizenler dan setiap kontributor.
-
 Versi seriusnya ada di bawah. Isinya sama, hanya dengan lebih banyak kata.
 
 ## Apa artinya bagi Anda

@@ -7,8 +7,6 @@
 
 Sisi ni wachoraji ramani, si mawakili. Ukisoma tovuti hii, ukichora jengo, ukishinda tuzo, ukishindwa kesi, au ukianzisha kampuni ya satelaiti kwa bahati mbaya: hilo ni jukumu lako.
 
-**Tafadhali usimshtaki Batu.** Si kwa unachofanya na taarifa hizi, si kwa unachopata kutoka kwazo, wala si kwa usichopata. Batu ana ramani za kuchora. Vivyo hivyo kwa kila mtu wa Yer Çizenler na kila mchangiaji.
-
 Toleo la kimaanani linafuata. Linasema jambo lilelile kwa maneno mengi zaidi.
 
 ## Hii inamaanisha nini kwako
